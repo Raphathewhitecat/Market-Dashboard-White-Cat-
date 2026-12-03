@@ -10,8 +10,20 @@ KST = dt.timezone(dt.timedelta(hours=9))
 today = dt.datetime.now(KST).date()
 warn = []
 
+# 이름 변경·삭제 항목을 기존 data/latest.json 에도 반영 (여러 번 실행해도 안전)
+REN = {"코스피": "KOSPI", "코스닥": "KOSDAQ", "다우존스": "Dow Jones", "나스닥": "NASDAQ"}
+DROP = {"코스피200", "코스닥150", "필라델피아 반도체", "글로벌 Agg", "독일채 10년", "MSCI ACWI", "MSCI ACWI (ETF)"}
+CUT = today - dt.timedelta(days=1)  # 전날까지의 확정 종가만 사용 (오늘 장중 값 제외)
+for g in D["groups"]:
+    g["r"] = [r for r in g["r"] if r[0] not in DROP]
+    for r in g["r"]:
+        r[0] = REN.get(r[0], r[0])
+for c in D["charts"]:
+    c["n"] = REN.get(c["n"], c["n"])
+
 def closes(sym, n=22):
     s = yf.Ticker(sym).history(period="2mo")["Close"].dropna()
+    s = s[[d <= CUT for d in s.index.date]]
     return s.tail(n)
 
 def num(v, dec=2):
@@ -29,14 +41,13 @@ def sign(x):
     return 1 if x > 0 else -1 if x < 0 else 0
 
 # 1) 야후파이낸스: 지수, 환율, 원자재, 코인
-IDX = {"코스피": "^KS11", "코스닥": "^KQ11", "코스피200": "^KS200", "MSCI ACWI": "ACWI",
-       "다우존스": "^DJI", "나스닥": "^IXIC", "S&P 500": "^GSPC", "필라델피아 반도체": "^SOX"}
+IDX = {"KOSPI": "^KS11", "KOSDAQ": "^KQ11", "Dow Jones": "^DJI", "NASDAQ": "^IXIC", "S&P 500": "^GSPC"}
 for name, sym in IDX.items():
     try:
         s = closes(sym); a, b = s.iloc[-1], s.iloc[-2]
         put(name, num(a), sign(a - b), num(abs(a - b)))
         for c in D["charts"]:
-            if c["n"] == name or (name == "S&P 500" and c["n"] == "S&P 500"):
+            if c["n"] == name:
                 pc = (a / b - 1) * 100
                 c.update(v=num(a), c=f"{'+' if pc >= 0 else '-'}{abs(pc):.2f}%", s=[round(x, 2) for x in s],
                          l=f"{s.index[0]:%m/%d}~{s.index[-1]:%m/%d}")
@@ -81,7 +92,7 @@ for name, sid in (("미국채 2년", "DGS2"), ("미국채 10년", "DGS10"), ("�
 # 3) 한국은행 ECOS: 시장금리(일별). 통계코드/항목코드는 ECOS 개발자 페이지에서 확인할 것
 def ecos(item):
     k = os.environ["ECOS_API_KEY"]; s = (today - dt.timedelta(days=14)).strftime("%Y%m%d")
-    u = f"https://ecos.bok.or.kr/api/StatisticSearch/{k}/json/kr/1/20/817Y002/D/{s}/{today:%Y%m%d}/{item}"
+    u = f"https://ecos.bok.or.kr/api/StatisticSearch/{k}/json/kr/1/20/817Y002/D/{s}/{CUT:%Y%m%d}/{item}"
     rows = requests.get(u, timeout=30).json()["StatisticSearch"]["row"]
     v = [float(r["DATA_VALUE"]) for r in rows]
     return v[-1], v[-2]
