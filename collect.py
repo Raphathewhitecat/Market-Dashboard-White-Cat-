@@ -113,6 +113,8 @@ summary: 아래 지표와 뉴스를 종합한 시황 정리 문단 3개(A4 3줄 
 형식: {{"kr":[...],"gl":[...],"summary":["...","...","..."]}}
 참고 지표: {json.dumps(D["groups"], ensure_ascii=False)}"""
 try:
+    if not os.getenv("ANTHROPIC_API_KEY"):
+        raise RuntimeError("SKIP")  # 키가 없으면 뉴스는 건너뜀 (data/news.json 을 직접 관리)
     cl = Anthropic()
     msg = cl.messages.create(model=os.getenv("MODEL", "claude-sonnet-5-5"), max_tokens=6000,
                              tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 10}],
@@ -122,7 +124,8 @@ try:
     D["news"] = {"kr": j["kr"], "gl": j["gl"]}; D["summary"] = j["summary"]
     D["title"] = f"{today:%m/%d} 기준 {scope} 시황 정리"
 except Exception as e:
-    warn.append("뉴스·시황: " + str(e)[:80])
+    if str(e) != "SKIP":
+        warn.append("뉴스·시황: " + str(e)[:80])
 
 D["asOf"] = today.isoformat(); D["warnings"] = warn
 json.dump(D, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
