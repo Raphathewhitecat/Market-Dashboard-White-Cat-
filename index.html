@@ -136,7 +136,7 @@ $('wn').textContent=(D.warnings||[]).length?'수집 실패 항목: '+D.warnings.
 const t=new Date(D.asOf);Y=t.getFullYear();M=t.getMonth();cal()}
 $('pv').onclick=()=>{M--;if(M<0){M=11;Y--}cal()};$('nx').onclick=()=>{M++;if(M>11){M=0;Y++}cal()};
 document.querySelectorAll('aside button').forEach(b=>b.onclick=()=>{document.querySelectorAll('aside button,section').forEach(x=>x.classList.remove('on'));b.classList.add('on');$(b.dataset.t).classList.add('on')});
-fetch('data/latest.json?'+Date.now()).then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{$('a').innerHTML='<div class="c">data/latest.json 을 불러오지 못했습니다. 파일을 http로 열어 주세요(더블클릭 불가).</div>'});
+Promise.all([fetch('data/latest.json?'+Date.now()).then(r=>r.json()),fetch('data/news.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,n])=>{D=j;if(n){D.news=n.news;D.summary=n.summary;D.title=n.title}render()}).catch(()=>{$('a').innerHTML='<div class="c">data/latest.json 을 불러오지 못했습니다. 파일을 http로 열어 주세요(더블클릭 불가).</div>'});
 </script>
 </body>
 </html>
