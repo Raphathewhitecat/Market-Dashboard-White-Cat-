@@ -1,0 +1,118 @@
+"""매일 data/latest.json 을 갱신한다. (GitHub Actions 에서 실행)
+필요한 환경변수: ANTHROPIC_API_KEY, FRED_API_KEY, ECOS_API_KEY
+주의: 작성 환경에서 외부 접속이 막혀 있어 실행 검증을 못 했다. 첫 실행 로그를 보고 수정할 것."""
+import os, re, json, datetime as dt, requests, yfinance as yf
+from anthropic import Anthropic
+
+P = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "latest.json")
+D = json.load(open(P, encoding="utf-8"))
+KST = dt.timezone(dt.timedelta(hours=9))
+today = dt.datetime.now(KST).date()
+warn = []
+
+def closes(sym, n=22):
+    s = yf.Ticker(sym).history(period="2mo")["Close"].dropna()
+    return s.tail(n)
+
+def num(v, dec=2):
+    return f"{v:,.{dec}f}"
+
+def put(name, text, d=0, diff=""):
+    for g in D["groups"]:
+        for r in g["r"]:
+            if r[0] == name:
+                r[1:] = [text, d, diff] if d else [text]
+                return
+    warn.append(name + "(행 없음)")
+
+def sign(x):
+    return 1 if x > 0 else -1 if x < 0 else 0
+
+# 1) 야후파이낸스: 지수, 환율, 원자재, 코인
+IDX = {"코스피": "^KS11", "코스닥": "^KQ11", "코스피200": "^KS200", "MSCI ACWI": "ACWI",
+       "다우존스": "^DJI", "나스닥": "^IXIC", "S&P 500": "^GSPC", "필라델피아 반도체": "^SOX"}
+for name, sym in IDX.items():
+    try:
+        s = closes(sym); a, b = s.iloc[-1], s.iloc[-2]
+        put(name, num(a), sign(a - b), num(abs(a - b)))
+        for c in D["charts"]:
+            if c["n"] == name or (name == "S&P 500" and c["n"] == "S&P 500"):
+                pc = (a / b - 1) * 100
+                c.update(v=num(a), c=f"{'+' if pc >= 0 else '-'}{abs(pc):.2f}%", s=[round(x, 2) for x in s],
+                         l=f"{s.index[0]:%m/%d}~{s.index[-1]:%m/%d}")
+    except Exception as e:
+        warn.append(name); put(name, "—")
+
+def fx(name, f, dec=2, unit=""):
+    try:
+        a, b = f(-1), f(-2)
+        put(name, num(a, dec), sign(a - b), num(abs(a - b), dec) if dec else "")
+    except Exception as e:
+        warn.append(name); put(name, "—")
+
+krw, jpy, eur, dxy = (closes(s, 5) for s in ("KRW=X", "JPY=X", "EURUSD=X", "DX-Y.NYB"))
+fx("원/달러", lambda i: krw.iloc[i], 1)
+fx("원/엔", lambda i: krw.iloc[i] / jpy.iloc[i], 2)  # 1엔당 원
+fx("원/유로", lambda i: krw.iloc[i] * eur.iloc[i], 1)
+fx("엔/달러", lambda i: jpy.iloc[i], 2)
+fx("유로/달러", lambda i: 1 / eur.iloc[i], 4)
+fx("달러인덱스", lambda i: dxy.iloc[i], 2)
+for name, sym, dec in (("WTI ($/배럴)", "CL=F", 2), ("금 ($/oz)", "GC=F", 2), ("비트코인 ($)", "BTC-USD", 0)):
+    try:
+        s = closes(sym, 5); a, b = s.iloc[-1], s.iloc[-2]
+        put(name, num(a, dec), sign(a - b), num(abs(a - b), dec))
+    except Exception:
+        warn.append(name); put(name, "—")
+
+# 2) FRED: 미국 금리·스프레드 (%)
+def fred(series):
+    u = "https://api.stlouisfed.org/fred/series/observations"
+    r = requests.get(u, params=dict(series_id=series, api_key=os.environ["FRED_API_KEY"], file_type="json",
+                                    sort_order="desc", limit=10), timeout=30).json()["observations"]
+    v = [float(o["value"]) for o in r if o["value"] != "."]
+    return v[0], v[1]
+for name, sid in (("미국채 2년", "DGS2"), ("미국채 10년", "DGS10"), ("미국채 30년", "DGS30"),
+                  ("미 회사채 스프레드", "BAMLC0A0CM"), ("미 하이일드 스프레드", "BAMLH0A0HYM2")):
+    try:
+        a, b = fred(sid); put(name, f"{a:.2f}%", sign(a - b), f"{abs(a-b)*100:.0f}bp")
+    except Exception:
+        warn.append(name); put(name, "—")
+
+# 3) 한국은행 ECOS: 시장금리(일별). 통계코드/항목코드는 ECOS 개발자 페이지에서 확인할 것
+def ecos(item):
+    k = os.environ["ECOS_API_KEY"]; s = (today - dt.timedelta(days=14)).strftime("%Y%m%d")
+    u = f"https://ecos.bok.or.kr/api/StatisticSearch/{k}/json/kr/1/20/817Y002/D/{s}/{today:%Y%m%d}/{item}"
+    rows = requests.get(u, timeout=30).json()["StatisticSearch"]["row"]
+    v = [float(r["DATA_VALUE"]) for r in rows]
+    return v[-1], v[-2]
+for name, item in (("국고채 3년", "010200000"), ("국고채 10년", "010210000"), ("회사채 AA- 3년", "010310000")):
+    try:
+        a, b = ecos(item); put(name, f"{a:.3f}%", sign(a - b), f"{abs(a-b)*100:.1f}bp")
+    except Exception:
+        warn.append(name); put(name, "—")
+
+# 4) 뉴스·시황: Claude + 웹검색
+first_of_week = today.weekday() == 0
+first_of_month = today.day <= 3 and today.weekday() < 5
+scope = "지난달 전체" if first_of_month else "지난주 전체" if first_of_week else "전날"
+prompt = f"""오늘은 {today} (KST). 한국·미국 시장 {scope}의 뉴스를 웹 검색으로 조사해 JSON만 출력해.
+조건: 국내(kr) 5개 이상, 해외(gl) 5개 이상, 중요한 순서. 해외는 미국 중심이되 프랑스 국채 금리 급등 같은 유럽·글로벌 대형 이슈는 반드시 포함.
+각 항목: {{"h":"수치가 들어간 한 줄 헤드라인","l":[["매체명","URL"],["매체명","URL"]]}} (링크는 검색으로 확인한 실제 URL만).
+summary: 아래 지표와 뉴스를 종합한 시황 정리 문단 3개(A4 3줄 분량). {scope}가 주/월이면 그 기간 정리.
+형식: {{"kr":[...],"gl":[...],"summary":["...","...","..."]}}
+참고 지표: {json.dumps(D["groups"], ensure_ascii=False)}"""
+try:
+    cl = Anthropic()
+    msg = cl.messages.create(model=os.getenv("MODEL", "claude-sonnet-5-5"), max_tokens=6000,
+                             tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 10}],
+                             messages=[{"role": "user", "content": prompt}])
+    text = "".join(b.text for b in msg.content if b.type == "text")
+    j = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+    D["news"] = {"kr": j["kr"], "gl": j["gl"]}; D["summary"] = j["summary"]
+    D["title"] = f"{today:%m/%d} 기준 {scope} 시황 정리"
+except Exception as e:
+    warn.append("뉴스·시황: " + str(e)[:80])
+
+D["asOf"] = today.isoformat(); D["warnings"] = warn
+json.dump(D, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("done; warnings:", warn)
