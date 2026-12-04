@@ -42,17 +42,35 @@ def sign(x):
 
 # 1) 야후파이낸스: 지수, 환율, 원자재, 코인
 IDX = {"KOSPI": "^KS11", "KOSDAQ": "^KQ11", "Dow Jones": "^DJI", "NASDAQ": "^IXIC", "S&P 500": "^GSPC"}
+def naver(code, n=22):
+    """네이버 증권 일별 종가 (야후가 한국 지수 최신일을 늦게 줄 때 보조로 사용)"""
+    r = requests.get(f"https://m.stock.naver.com/api/index/{code}/price", params=dict(pageSize=n, page=1),
+                     headers={"User-Agent": "Mozilla/5.0"}, timeout=20).json()
+    rows = sorted((x["localTradedAt"][:10], float(str(x["closePrice"]).replace(",", ""))) for x in r)
+    return [(d, v) for d, v in rows if d <= CUT.isoformat()]
+
 for name, sym in IDX.items():
     try:
-        s = closes(sym); a, b = s.iloc[-1], s.iloc[-2]
-        put(name, num(a), sign(a - b), num(abs(a - b)))
+        s = closes(sym)
+        days = [f"{d:%Y-%m-%d}" for d in s.index]; vals = [float(x) for x in s]
+        print(name, "yahoo last:", days[-1])
+        if name in ("KOSPI", "KOSDAQ"):
+            try:
+                nv = naver(name)
+                print(name, "naver last:", nv[-1][0] if nv else None)
+                if nv and len(nv) > 1 and nv[-1][0] > days[-1]:
+                    days = [d for d, _ in nv]; vals = [v for _, v in nv]
+            except Exception as e:
+                print(name, "naver fail:", str(e)[:80])
+        a, b = vals[-1], vals[-2]
+        put(name, num(a, 1), sign(a - b), num(abs(a - b), 1))
         for c in D["charts"]:
             if c["n"] == name:
                 pc = (a / b - 1) * 100
-                c.update(v=num(a), c=f"{'+' if pc >= 0 else '-'}{abs(pc):.2f}%", s=[round(x, 2) for x in s],
-                         l=f"{s.index[0]:%m/%d}~{s.index[-1]:%m/%d}")
+                c.update(v=num(a, 1),c=f"{'+' if pc >= 0 else '-'}{abs(pc):.2f}%", s=[round(x, 2) for x in vals],
+                         l=f"{days[0][5:].replace('-', '/')}~{days[-1][5:].replace('-', '/')}")
     except Exception as e:
-        warn.append(name); put(name, "—")
+        warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
 
 def fx(name, f, dec=2, unit=""):
     try:
@@ -62,13 +80,13 @@ def fx(name, f, dec=2, unit=""):
         warn.append(name); put(name, "—")
 
 krw, jpy, eur, dxy = (closes(s, 5) for s in ("KRW=X", "JPY=X", "EURUSD=X", "DX-Y.NYB"))
-fx("원/달러", lambda i: krw.iloc[i], 1)
+fx("원/달러", lambda i: krw.iloc[i], 2)
 fx("원/엔", lambda i: krw.iloc[i] / jpy.iloc[i], 2)  # 1엔당 원
-fx("원/유로", lambda i: krw.iloc[i] * eur.iloc[i], 1)
+fx("원/유로", lambda i: krw.iloc[i] * eur.iloc[i], 2)
 fx("엔/달러", lambda i: jpy.iloc[i], 2)
-fx("유로/달러", lambda i: 1 / eur.iloc[i], 4)
+fx("유로/달러", lambda i: 1 / eur.iloc[i], 2)
 fx("달러인덱스", lambda i: dxy.iloc[i], 2)
-for name, sym, dec in (("WTI ($/배럴)", "CL=F", 2), ("금 ($/oz)", "GC=F", 2), ("비트코인 ($)", "BTC-USD", 0)):
+for name, sym, dec in (("WTI ($/배럴)", "CL=F", 1), ("금 ($/oz)", "GC=F", 1), ("비트코인 ($)", "BTC-USD", 1)):
     try:
         s = closes(sym, 5); a, b = s.iloc[-1], s.iloc[-2]
         put(name, num(a, dec), sign(a - b), num(abs(a - b), dec))
@@ -86,8 +104,8 @@ for name, sid in (("미국채 2년", "DGS2"), ("미국채 10년", "DGS10"), ("�
                   ("미 회사채 스프레드", "BAMLC0A0CM"), ("미 하이일드 스프레드", "BAMLH0A0HYM2")):
     try:
         a, b = fred(sid); put(name, f"{a:.2f}%", sign(a - b), f"{abs(a-b)*100:.0f}bp")
-    except Exception:
-        warn.append(name); put(name, "—")
+    except Exception as e:
+        warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
 
 # 3) 한국은행 ECOS: 시장금리(일별). 통계코드/항목코드는 ECOS 개발자 페이지에서 확인할 것
 def ecos(item):
@@ -98,9 +116,9 @@ def ecos(item):
     return v[-1], v[-2]
 for name, item in (("국고채 3년", "010200000"), ("국고채 10년", "010210000"), ("회사채 AA- 3년", "010310000")):
     try:
-        a, b = ecos(item); put(name, f"{a:.3f}%", sign(a - b), f"{abs(a-b)*100:.1f}bp")
-    except Exception:
-        warn.append(name); put(name, "—")
+        a, b = ecos(item); put(name, f"{a:.2f}%", sign(a - b), f"{abs(a-b)*100:.0f}bp")
+    except Exception as e:
+        warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
 
 # 4) 뉴스·시황: Claude + 웹검색
 first_of_week = today.weekday() == 0
