@@ -1,7 +1,7 @@
 name: daily-update
 on:
   schedule:
-    - cron: "30 22 * * 0-4"   # 평일 07:30 KST (UTC 22:30, 일~목)
+    - cron: "30 22 * * 0-5"   # 평일 07:30 KST (UTC 22:30, 일~목)
   workflow_dispatch:
 permissions:
   contents: write
