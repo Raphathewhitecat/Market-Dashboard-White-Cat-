@@ -81,6 +81,18 @@ def fx(name, f, dec=2, unit=""):
 
 krw, jpy, eur, dxy = (closes(s, 5) for s in ("KRW=X", "JPY=X", "EURUSD=X", "DX-Y.NYB"))
 fx("원/달러", lambda i: krw.iloc[i], 2)
+# 원/달러는 한국은행 ECOS 종가(15:30) 우선, 없거나 야후보다 늦으면 야후 값 유지
+try:
+    k = os.environ["ECOS_API_KEY"]; st = (today - dt.timedelta(days=14)).strftime("%Y%m%d")
+    u = f"https://ecos.bok.or.kr/api/StatisticSearch/{k}/json/kr/1/20/731Y003/D/{st}/{CUT:%Y%m%d}/0000003"
+    rows = requests.get(u, timeout=30).json()["StatisticSearch"]["row"]
+    last = dt.datetime.strptime(rows[-1]["TIME"], "%Y%m%d").date()
+    a, b = (float(str(r["DATA_VALUE"]).replace(",", "")) for r in (rows[-1], rows[-2]))
+    print("원/달러 ecos last:", last, a, "yahoo last:", krw.index[-1].date())
+    if last >= krw.index[-1].date():
+        put("원/달러", num(a, 2), sign(a - b), num(abs(a - b), 2))
+except Exception as e:
+    print("원/달러 ecos fail:", str(e)[:80])
 fx("원/엔", lambda i: krw.iloc[i] / jpy.iloc[i], 2)  # 1엔당 원
 fx("원/유로", lambda i: krw.iloc[i] * eur.iloc[i], 2)
 fx("엔/달러", lambda i: jpy.iloc[i], 2)
