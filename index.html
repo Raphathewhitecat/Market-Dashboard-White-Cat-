@@ -73,7 +73,8 @@ svg.sp{width:100%;height:46px;display:block;margin-top:6px}
 details{flex:1;padding:11px 0;border-bottom:1px solid var(--bd)}
 summary{cursor:pointer;font-weight:700;font-size:16.5px;line-height:1.5}
 details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-break:break-all;font-weight:700}
-.sh{display:flex;align-items:center;justify-content:space-between}.tg{display:flex;gap:6px;margin-top:16px}.tg button{border:0;border-radius:999px;padding:6px 16px;font:inherit;font-size:14px;font-weight:800;background:rgba(255,255,255,.25);color:#fff;cursor:pointer}.tg button.on{background:var(--yel);color:var(--navy)}.sum p{margin:0 0 12px;font-size:16.5px;line-height:1.9}
+.tabs{display:flex;align-items:flex-end;gap:5px;margin:26px 0 0 22px}.tabs button{border:0;border-radius:14px 14px 0 0;padding:0 28px;height:38px;font:inherit;font-size:15px;font-weight:800;background:#d9cfb4;color:#6a7385;cursor:pointer}.tabs button.on{height:50px;font-size:18px;background:var(--card);color:var(--navy);box-shadow:inset 0 5px 0 var(--yel)}.fc{padding-top:22px}.fc h3{font-size:20px;font-weight:900;margin:0 0 16px;color:var(--navy)}
+.sum p{margin:0 0 12px;font-size:16.5px;line-height:1.9}
 .note{font-size:13px;color:#fff;opacity:.9;margin-top:12px}
 /* 모바일 모드 */
 .mob .app{flex-direction:column;margin:12px;gap:12px;min-width:0}
@@ -126,7 +127,7 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 <section id="b">
 <h2>주요 뉴스</h2>
 <div class="eq"><div class="c"><h3>국내</h3><div id="nk"></div></div><div class="c"><h3>해외</h3><div id="nf"></div></div></div>
-<div class="sh"><h2 id="st">시황 정리</h2><div class="tg" id="tg"><button data-k="d" class="on">Daily</button><button data-k="w">Weekly</button></div></div><div class="c sum" id="sm"></div><div class="c sum" id="ws" style="display:none"></div>
+<div class="tabs" id="tg"><button data-k="d" class="on">Daily</button><button data-k="w">Weekly</button></div><div class="c sum fc"><h3 id="st"></h3><div id="sm"></div><div id="ws" style="display:none"></div></div>
 <div class="note" id="wn"></div>
 </section>
 </main>
@@ -156,7 +157,7 @@ $('pl').innerHTML=['m','x','h'].map(t=>{const e=D.events.filter(x=>x[1]==t&&x[0]
 return '<div class="pill" style="background:var(--'+t+')"><div><b>'+pad(dt.getMonth()+1)+'/'+pad(dt.getDate())+' ('+WD[dt.getDay()]+')</b><span>'+e[2]+'</span></div><u>›</u></div>'}).join('');
 $('nk').innerHTML=nh(D.news.kr);$('nf').innerHTML=nh(D.news.gl);
 $('sm').innerHTML=D.summary.map(p=>'<p>'+p+'</p>').join('');
-const hasW=D.weekly&&D.weekly.summary;$('ws').innerHTML=hasW?D.weekly.summary.map(p=>'<p>'+p+'</p>').join(''):'';$('tg').style.display=hasW?'flex':'none';
+const hasW=D.weekly&&D.weekly.summary;$('ws').innerHTML=hasW?D.weekly.summary.map(p=>'<p>'+p+'</p>').join(''):'';$('tg').style.display=hasW?'flex':'none';if(!hasW)$('tg').style.display='none';
 const tgl=k=>{const w=k=='w'&&hasW;$('sm').style.display=w?'none':'';$('ws').style.display=w?'':'none';$('st').textContent=w?(D.weekly.title||'지난주 시황'):D.title;document.querySelectorAll('#tg button').forEach(b=>b.classList.toggle('on',b.dataset.k==(w?'w':'d')))};
 document.querySelectorAll('#tg button').forEach(b=>b.onclick=()=>tgl(b.dataset.k));tgl('d');
 $('wn').textContent=(D.warnings||[]).length?'수집 실패 항목: '+D.warnings.join(', '):'';
