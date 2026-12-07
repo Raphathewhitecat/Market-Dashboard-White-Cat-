@@ -126,7 +126,7 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 <section id="b">
 <h2>주요 뉴스</h2>
 <div class="eq"><div class="c"><h3>국내</h3><div id="nk"></div></div><div class="c"><h3>해외</h3><div id="nf"></div></div></div>
-<h2 id="st">시황 정리</h2><div class="c sum" id="sm"></div>
+<div class="eq"><div id="wk"><h2 id="wt">지난주 시황</h2><div class="c sum" id="ws"></div></div><div><h2 id="st">시황 정리</h2><div class="c sum" id="sm"></div></div></div>
 <div class="note" id="wn"></div>
 </section>
 </main>
@@ -156,11 +156,12 @@ $('pl').innerHTML=['m','x','h'].map(t=>{const e=D.events.filter(x=>x[1]==t&&x[0]
 return '<div class="pill" style="background:var(--'+t+')"><div><b>'+pad(dt.getMonth()+1)+'/'+pad(dt.getDate())+' ('+WD[dt.getDay()]+')</b><span>'+e[2]+'</span></div><u>›</u></div>'}).join('');
 $('nk').innerHTML=nh(D.news.kr);$('nf').innerHTML=nh(D.news.gl);
 $('st').textContent=D.title;$('sm').innerHTML=D.summary.map(p=>'<p>'+p+'</p>').join('');
+if(D.weekly&&D.weekly.summary){$('wt').textContent=D.weekly.title||'지난주 시황';$('ws').innerHTML=D.weekly.summary.map(p=>'<p>'+p+'</p>').join('')}else $('wk').style.display='none';
 $('wn').textContent=(D.warnings||[]).length?'수집 실패 항목: '+D.warnings.join(', '):'';
 const t=new Date(D.asOf);Y=t.getFullYear();M=t.getMonth();cal()}
 $('pv').onclick=()=>{M--;if(M<0){M=11;Y--}cal()};$('nx').onclick=()=>{M++;if(M>11){M=0;Y++}cal()};
 document.querySelectorAll('aside button').forEach(b=>b.onclick=()=>{document.querySelectorAll('aside button,section').forEach(x=>x.classList.remove('on'));b.classList.add('on');$(b.dataset.t).classList.add('on')});
-Promise.all([fetch('data/latest.json?'+Date.now()).then(r=>r.json()),fetch('data/news.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),fetch('data/events.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,n,e])=>{D=j;if(n){D.news=n.news;D.summary=n.summary;D.title=n.title}if(e&&e.events)D.events=e.events;render()}).catch(()=>{$('a').innerHTML='<div class="c">data/latest.json 을 불러오지 못했습니다. 파일을 http로 열어 주세요(더블클릭 불가).</div>'});
+Promise.all([fetch('data/latest.json?'+Date.now()).then(r=>r.json()),fetch('data/news.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),fetch('data/events.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),fetch('data/weekly.json?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,n,e,w])=>{D=j;if(n){D.news=n.news;D.summary=n.summary;D.title=n.title}D.weekly=w;if(e&&e.events)D.events=e.events;render()}).catch(()=>{$('a').innerHTML='<div class="c">data/latest.json 을 불러오지 못했습니다. 파일을 http로 열어 주세요(더블클릭 불가).</div>'});
 </script>
 </body>
 </html>
