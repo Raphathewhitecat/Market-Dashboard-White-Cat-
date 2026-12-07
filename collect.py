@@ -26,6 +26,13 @@ def closes(sym, n=22):
     s = s[[d <= CUT for d in s.index.date]]
     return s.tail(n)
 
+def ytd(sym):
+    """올해 1월 첫 거래일부터 전일까지 종가 (차트용)"""
+    s = yf.Ticker(sym).history(period="2y")["Close"].dropna()
+    Y0 = dt.date(today.year, 1, 1)
+    s = s[[Y0 <= d <= CUT for d in s.index.date]]
+    return s
+
 def num(v, dec=2):
     return f"{v:,.{dec}f}"
 
@@ -51,15 +58,16 @@ def naver(code, n=22):
 
 for name, sym in IDX.items():
     try:
-        s = closes(sym)
+        s = ytd(sym)
         days = [f"{d:%Y-%m-%d}" for d in s.index]; vals = [float(x) for x in s]
         print(name, "yahoo last:", days[-1])
         if name in ("KOSPI", "KOSDAQ"):
             try:
                 nv = naver(name)
                 print(name, "naver last:", nv[-1][0] if nv else None)
-                if nv and len(nv) > 1 and nv[-1][0] > days[-1]:
-                    days = [d for d, _ in nv]; vals = [v for _, v in nv]
+                for d, v in nv:
+                    if d > days[-1]:
+                        days.append(d); vals.append(v)
             except Exception as e:
                 print(name, "naver fail:", str(e)[:80])
         a, b = vals[-1], vals[-2]
