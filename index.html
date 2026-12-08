@@ -46,7 +46,7 @@ h2::before{content:"";display:inline-block;width:12px;height:12px;background:var
 .tile{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:18px;flex:none}
 .tile.up{background:var(--upbg);color:var(--up)}.tile.dn{background:var(--dnbg);color:var(--dn)}
 .pct{font-size:17px;font-weight:900;margin-top:14px}
-svg.sp{width:100%;height:46px;display:block;margin-top:6px}
+.ch{position:relative;width:100%;height:150px;margin-top:8px;touch-action:pan-y;cursor:crosshair}.ch svg{display:block;width:100%;height:100%;overflow:visible}.ch .tp{position:absolute;pointer-events:none;background:var(--navy);color:#fff;font-size:12.5px;font-weight:800;padding:5px 9px;border-radius:8px;white-space:nowrap;display:none;z-index:5}.ch .tp i{font-style:normal;font-weight:600;opacity:.75;margin-right:6px}
 .cap{font-size:12.5px;color:var(--mut);margin-top:4px}
 .up{color:var(--up)}.dn{color:var(--dn)}.nu{color:var(--mut)}
 .c h3{font-size:18px;font-weight:900;margin:0 0 12px}
@@ -88,7 +88,7 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 .mob .two,.mob .eq,.mob .pills{grid-template-columns:1fr;gap:12px}
 .mob .c{padding:14px;border-radius:20px}
 .mob .v{font-size:20px}.mob .tile{width:32px;height:32px;font-size:13px;border-radius:10px}.mob .n{font-size:13px}
-.mob .pct{font-size:14px;margin-top:8px}.mob svg.sp{height:34px}.mob .cap{font-size:11px}
+.mob .pct{font-size:14px;margin-top:8px}.mob .ch{height:120px}.mob .cap{font-size:11px}
 .mob .th{display:none}
 .mob .tr{grid-template-columns:1fr auto;gap:0 6px;padding:9px 2px}
 .mob .tr span{grid-column:1/-1;font-size:13px;color:var(--mut)}
@@ -135,11 +135,27 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 <script>
 const $=i=>document.getElementById(i);
 let D,Y,M,mob;const pad=n=>String(n).padStart(2,'0');
-function setMode(m){mob=m;document.body.classList.toggle('mob',m);$('mb').textContent=m?'PC 모드':'Mobile 모드';try{localStorage.setItem('mode',m?'m':'p')}catch(e){}}
+function setMode(m){mob=m;document.body.classList.toggle('mob',m);$('mb').textContent=m?'PC 모드':'Mobile 모드';try{localStorage.setItem('mode',m?'m':'p')}catch(e){}try{drawAll()}catch(e){}}
 try{const s=localStorage.getItem('mode');mob=s?s=='m':matchMedia('(max-width:860px)').matches}catch(e){mob=matchMedia('(max-width:860px)').matches}
 $('mb').onclick=()=>setMode(!mob);setMode(mob);
 function sp(a){if(a.length<2)return'';const mn=Math.min(...a),mx=Math.max(...a),n=a.length-1;
 return '<svg class="sp" viewBox="0 0 100 40" preserveAspectRatio="none"><polyline fill="none" stroke="currentColor" stroke-width="2.4" vector-effect="non-scaling-stroke" points="'+a.map((v,i)=>(4+i*92/n).toFixed(1)+','+(mx==mn?20:(36-(v-mn)/(mx-mn)*30)).toFixed(1)).join(' ')+'"/></svg>'}
+function nice(mn,mx,n){const r=(mx-mn)||1,s0=r/n,m=Math.pow(10,Math.floor(Math.log10(s0))),f=s0/m,st=(f<1.5?1:f<3?2:f<7?5:10)*m,o=[];for(let v=Math.ceil(mn/st)*st;v<=mx+1e-9;v+=st)o.push(v);return o}
+const f2=v=>v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),f0=v=>Math.round(v).toLocaleString('en-US');
+function drawChart(el){const c=D.charts[+el.dataset.i],a=c.s,d=c.d,n=a.length;el.innerHTML='';if(n<2)return;
+const W=el.clientWidth,H=el.clientHeight,L=42,R=6,T=8,B=20,mn=Math.min(...a),mx=Math.max(...a),pad=(mx-mn)*.06||1,lo=mn-pad,hi=mx+pad;
+const X=i=>L+i*(W-L-R)/(n-1),Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+let g='';nice(lo,hi,4).forEach(v=>{const y=Y(v);g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" stroke="var(--bd)" stroke-width="1"/><text x="'+(L-6)+'" y="'+(y+3.5)+'" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--mut)">'+f0(v)+'</text>'});
+if(d){let last=-99;d.forEach((x,i)=>{if(i&&x.slice(0,7)==d[i-1].slice(0,7))return;const px=X(i);if(px-last<30)return;last=px;g+='<text x="'+px+'" y="'+(H-5)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--mut)">'+(+x.slice(5,7))+'월</text>'})}
+g+='<polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" points="'+a.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ')+'"/>';
+g+='<line class="hl" y1="'+T+'" y2="'+(H-B)+'" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" style="display:none"/><circle class="hd" r="5" fill="currentColor" stroke="#fff" stroke-width="2" style="display:none"/>';
+el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'">'+g+'</svg><div class="tp"></div>';
+const hl=el.querySelector('.hl'),hd=el.querySelector('.hd'),tp=el.querySelector('.tp');
+const show=e=>{const r=el.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round((e.clientX-r.left-L)/((W-L-R)/(n-1)))));const x=X(i),y=Y(a[i]);hl.setAttribute('x1',x);hl.setAttribute('x2',x);hl.style.display='';hd.setAttribute('cx',x);hd.setAttribute('cy',y);hd.style.display='';tp.innerHTML=(d?'<i>'+d[i].slice(5).replace('-','/')+'</i>':'')+f2(a[i]);tp.style.display='block';const w=tp.offsetWidth;tp.style.left=Math.max(0,Math.min(W-w,x-w/2))+'px';tp.style.top=Math.max(0,y-40)+'px'};
+const hide=()=>{hl.style.display=hd.style.display=tp.style.display='none'};
+el.onpointermove=show;el.onpointerdown=show;el.onpointerleave=hide;el.onpointercancel=hide}
+function drawAll(){document.querySelectorAll('.ch').forEach(drawChart)}
+window.addEventListener('resize',drawAll);
 const nh=a=>a.map((n,i)=>'<div class="nk"><i>'+(i+1)+'</i><details><summary>'+n.h+'</summary>'+n.l.map(l=>'<a href="'+l[1]+'" target="_blank" rel="noopener">+ '+l[0]+'</a>').join('')+'</details></div>').join('');
 const WD='일월화수목금토';
 function cal(){const f=new Date(Y,M,1).getDay(),d=new Date(Y,M+1,0).getDate(),k=Y+'-'+pad(M+1)+'-';
@@ -151,7 +167,8 @@ const l=D.events.filter(x=>x[0].startsWith(k));
 let pd='';$('el').innerHTML=l.length?l.map(x=>{const s=x[0]!=pd;pd=x[0];return '<div class="ev'+(s?' f':'')+'"><i>'+(s?x[0].slice(5).replace('-','/'):'')+'</i><span class="d" style="background:var(--'+x[1]+')"></span>'+x[2]+'</div>'}).join(''):'<div class="ev nu">등록된 일정이 없습니다.</div>'}
 function render(){
 const ds=D.asOf.replace(/-/g,'.');$('fd').textContent=ds;$('sd').textContent=ds+' · 전일 종가 기준 · 한국 · 미국 시황';$('rd').textContent=ds.slice(5);
-$('sp').innerHTML=D.charts.map(s=>{const u=s.c[0]=='+',k=u?'up':'dn';return '<div class="c"><div class="row"><div><div class="v">'+s.v+'</div><div class="n">'+s.n+'</div></div><div class="tile '+k+'">'+(u?'▲':'▼')+'</div></div><div class="pct '+k+'">'+s.c+'</div><div class="'+k+'">'+sp(s.s)+'</div><div class="cap">'+s.l+'</div></div>'}).join('');
+$('sp').innerHTML=D.charts.map(s=>{const u=s.c[0]=='+',k=u?'up':'dn';return '<div class="c"><div class="row"><div><div class="v">'+s.v+'</div><div class="n">'+s.n+'</div></div><div class="tile '+k+'">'+(u?'▲':'▼')+'</div></div><div class="pct '+k+'">'+s.c+'</div><div class="ch '+k+'" data-i="'+D.charts.indexOf(s)+'"></div><div class="cap">'+s.l+'</div></div>'}).join('');
+drawAll();
 $('gr').innerHTML=D.groups.map(g=>'<div class="c"><h3>'+g.t+'</h3><div class="th"><span>항목</span><span>종가</span><span>전일비</span></div>'+g.r.map(r=>{const k=r[2]==1?'up':r[2]==-1?'dn':'nu';return '<div class="tr"><span>'+r[0]+'</span><b>'+r[1]+'</b><em class="'+k+'">'+(r[2]?(r[2]==1?'▲ ':'▼ ')+r[3]:'')+'</em></div>'}).join('')+'</div>').join('');
 $('pl').innerHTML=['m','x','h'].map(t=>{const e=D.events.filter(x=>x[1]==t&&x[0]>=D.asOf).sort((a,b)=>a[0]<b[0]?-1:1)[0];if(!e)return'';const dt=new Date(e[0]);
 return '<div class="pill" style="background:var(--'+t+')"><div><b>'+pad(dt.getMonth()+1)+'/'+pad(dt.getDate())+' ('+WD[dt.getDay()]+')</b><span>'+e[2]+'</span></div><u>›</u></div>'}).join('');
