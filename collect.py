@@ -76,6 +76,7 @@ for name, sym in IDX.items():
             if c["n"] == name:
                 pc = (a / b - 1) * 100
                 c.update(v=num(a, 1),c=f"{'+' if pc >= 0 else '-'}{abs(pc):.2f}%", s=[round(x, 2) for x in vals],
+                         d=days,
                          l=f"{days[0][5:].replace('-', '/')}~{days[-1][5:].replace('-', '/')}")
     except Exception as e:
         warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
