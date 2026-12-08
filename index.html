@@ -38,7 +38,7 @@ h2{color:#fff;font-size:21px;font-weight:900;margin:30px 0 14px}
 h2::before{content:"";display:inline-block;width:12px;height:12px;background:var(--yel);border-radius:3px;margin-right:9px}
 .c{background:var(--card);border-radius:24px;padding:22px;box-shadow:0 8px 20px rgba(11,42,91,.18)}
 .g4,.gt{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.two{display:grid;grid-template-columns:minmax(0,640px) 1fr;gap:20px;align-items:start}
+.two{display:grid;grid-template-columns:minmax(0,700px) 1fr;gap:20px;align-items:stretch}.evc{position:relative;min-height:320px}.evw{position:absolute;inset:22px;display:flex;flex-direction:column}.evw h3{flex:none}
 .eq{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .row{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .v{font-size:32px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
@@ -62,7 +62,7 @@ h2::before{content:"";display:inline-block;width:12px;height:12px;background:var
 .dy{aspect-ratio:1/1;background:var(--hd);border-radius:12px;padding:7px 8px;font-weight:700;font-size:15px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;line-height:1.2}
 .dy.e{background:transparent}.dy.t{background:var(--yel);color:var(--navy)}
 .d{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:3px}
-#el{max-height:720px;overflow-y:auto}
+#el{flex:1;min-height:0;overflow-y:auto}
 .ev{padding:3px 0;font-size:15.5px;font-weight:700;line-height:1.45}.ev.f{border-top:1px solid var(--bd);margin-top:8px;padding-top:11px}.ev:first-child{border-top:0;margin-top:0;padding-top:3px}
 .ev i{display:inline-block;width:58px;white-space:nowrap;font-style:normal;color:var(--mut);font-variant-numeric:tabular-nums;font-weight:900}
 .pills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -85,7 +85,7 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 .mob .hero{padding:56px 20px 22px;min-height:0;border-radius:22px}.mob .hero::before{right:0;top:0;width:10px;height:100%;transform:none}
 .mob h1{font-size:28px}.mob .sub{font-size:14px}.mob .ring{display:none}
 .mob .g4,.mob .gt{grid-template-columns:1fr 1fr;gap:12px}
-.mob .two,.mob .eq,.mob .pills{grid-template-columns:1fr;gap:12px}
+.mob .two,.mob .eq,.mob .pills{grid-template-columns:1fr;gap:12px}.mob .evc{height:420px}.mob .evw{inset:16px}
 .mob .c{padding:14px;border-radius:20px}
 .mob .v{font-size:20px}.mob .tile{width:32px;height:32px;font-size:13px;border-radius:10px}.mob .n{font-size:13px}
 .mob .pct{font-size:14px;margin-top:8px}.mob .ch{height:120px}.mob .cap{font-size:11px}
@@ -120,7 +120,7 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 <h2>주요 일정</h2>
 <div class="two">
 <div class="c"><div class="nav"><button id="pv">◀</button><b id="mt"></b><button id="nx">▶</button></div><div class="cal" id="cl"></div></div>
-<div class="c"><h3 id="evt"></h3><div id="el"></div></div>
+<div class="c evc"><div class="evw"><h3 id="evt"></h3><div id="el"></div></div></div>
 </div>
 <h2>다가오는 일정</h2><div class="pills" id="pl"></div>
 </section>
