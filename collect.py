@@ -119,12 +119,90 @@ def fred(series):
     u = "https://api.stlouisfed.org/fred/series/observations"
     r = requests.get(u, params=dict(series_id=series, api_key=os.environ["FRED_API_KEY"], file_type="json",
                                     sort_order="desc", limit=10), timeout=30).json()["observations"]
-    v = [float(o["value"]) for o in r if o["value"] != "."]
-    return v[0], v[1]
-for name, sid in (("미국채 2년", "DGS2"), ("미국채 10년", "DGS10"), ("미국채 30년", "DGS30"),
-                  ("미 회사채 스프레드", "BAMLC0A0CM"), ("미 하이일드 스프레드", "BAMLH0A0HYM2")):
+    v = [(o["date"], float(o["value"])) for o in r if o["value"] != "."]
+    return v[0][1], v[1][1], dt.date.fromisoformat(v[0][0])
+
+# 기대 기준일: 전일(CUT) 이전의 마지막 평일 (미국 마감일)
+EXP = CUT
+while EXP.weekday() >= 5:
+    EXP -= dt.timedelta(days=1)
+
+def yld(sym):
+    """야후 금리지수(%)에서 마지막 2개 종가와 마지막 날짜"""
+    s = yf.Ticker(sym).history(period="1mo")["Close"].dropna()
+    s = s[[d <= CUT for d in s.index.date]]
+    a, b = float(s.iloc[-1]), float(s.iloc[-2])
+    if not (0 < a < 20): raise ValueError("yield range")
+    return a, b, s.index[-1].date()
+
+_tcache = {}
+def treasury(col):
+    """미 재무부 공식 일별 수익률 곡선(CSV). col 예: '10 Yr'"""
+    import csv, io
+    rows = []
+    for y in (CUT.year, CUT.year - 1):
+        if y not in _tcache:
+            u = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+                 f"{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
+            _tcache[y] = list(csv.DictReader(io.StringIO(requests.get(u, timeout=30).text)))
+        rows += _tcache[y]
+        if len(rows) >= 3: break
+    pts = []
+    for r in rows:
+        try:
+            d = dt.datetime.strptime(r["Date"], "%m/%d/%Y").date()
+            if d <= CUT and r[col].strip(): pts.append((d, float(r[col])))
+        except Exception:
+            pass
+    pts.sort(reverse=True)
+    return pts[0][1], pts[1][1], pts[0][0]
+
+def stooq(sym):
+    import csv, io
+    t = requests.get(f"https://stooq.com/q/d/l/?s={sym}&i=d", timeout=30).text
+    pts = []
+    for r in csv.DictReader(io.StringIO(t)):
+        try:
+            d = dt.date.fromisoformat(r["Date"])
+            if d <= CUT: pts.append((d, float(r["Close"])))
+        except Exception:
+            pass
+    pts.sort(reverse=True)
+    return pts[0][1], pts[1][1], pts[0][0]
+
+def us_yield(name, tcol, sid, ysym, ssym):
+    """재무부 → FRED → 야후 → Stooq 순서로 시도. 기대 기준일(EXP) 이상이면 즉시 채택"""
+    best = None
+    for src, fn in (("재무부", lambda: treasury(tcol)), ("FRED", lambda: fred(sid)),
+                    ("야후", lambda: yld(ysym)), ("Stooq", lambda: stooq(ssym))):
+        try:
+            a, b, d = fn()
+            print(name, src, "last:", d, a, "expected:", EXP)
+        except Exception as e:
+            print(name, src, "fail:", str(e)[:60]); continue
+        if best is None or d > best[2]:
+            best = (a, b, d, src)
+        if d >= EXP:
+            break
+    if best is None: raise RuntimeError("모든 소스 실패")
+    a, b, d, src = best
+    if d < EXP: warn.append(f"{name}: 최신 아님({d:%m/%d}, {src})")
+    put(name, f"{a:.2f}%", sign(a - b), f"{abs(a-b)*100:.0f}bp")
+
+for name, tcol, sid, ysym, ssym in (("미국채 2년", "2 Yr", "DGS2", "2YY=F", "2usy.b"),
+                                    ("미국채 10년", "10 Yr", "DGS10", "^TNX", "10usy.b"),
+                                    ("미국채 30년", "30 Yr", "DGS30", "^TYX", "30usy.b")):
     try:
-        a, b = fred(sid); put(name, f"{a:.2f}%", sign(a - b), f"{abs(a-b)*100:.0f}bp")
+        us_yield(name, tcol, sid, ysym, ssym)
+    except Exception as e:
+        warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
+
+for name, sid in (("미 회사채 스프레드", "BAMLC0A0CM"), ("미 하이일드 스프레드", "BAMLH0A0HYM2")):
+    try:
+        a, b, ld = fred(sid)
+        print(name, "FRED last:", ld, a, "expected:", EXP)
+        if ld < EXP: warn.append(f"{name}: 최신 아님({ld:%m/%d})")
+        put(name, f"{a:.2f}%", sign(a - b), f"{abs(a-b)*100:.0f}bp")
     except Exception as e:
         warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
 
