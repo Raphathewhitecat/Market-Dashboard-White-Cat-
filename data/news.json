@@ -1,178 +1,194 @@
 {
- "title": "2026.12.09 Daily 시황",
+ "title": "2026.12.10 Daily 시황",
  "news": {
   "kr": [
    {
-    "h": "[수요일] 코스피 5,260.88(-1.27%)·코스닥 724.63(-0.67%) 동반 하락: 코스피 5,241.31(-1.63%)로 출발해 장중 내내 약세, FOMC 경계감·AI 악재",
+    "h": "[목요일] 코스피 5,351.09(+1.71%)·코스닥 733.78(+1.26%) 하루 만에 반등: 5,424.23(+3.10%) 갭상승 출발, 장중 5,445.97까지 올랐다가 상승폭 축소",
     "l": [
      [
-      "머니투데이",
-      "https://www.mt.co.kr/stock/2026/12/09/2026120915511056128"
+      "폴리뉴스",
+      "https://polinews.co.kr/news/articleView.html?idxno=750460"
      ],
      [
-      "핀포인트뉴스",
-      "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512602"
+      "헤럴드경제",
+      "https://biz.heraldcorp.com/article/10965890"
+     ],
+     [
+      "아시아포커스",
+      "https://www.asiafocus.co.kr/ko-kr/articles/2788"
      ]
     ]
    },
    {
-    "h": "[수요일] 외국인 코스피 4거래일 연속 순매도(9,200억원대, 누적 약 3.5조원)·기관 약 3,720억원 순매도 vs 개인 약 3,440억원·기타법인 약 9,490억원 순매수",
+    "h": "[목요일] 외국인 코스피 5거래일 연속 순매도(약 4,400~4,570억원)·개인 약 6,910억원 순매도 vs 기관 약 1,870억원·기타법인 약 9,440억원 순매수…코스닥은 외국인·기관 동반 순매수",
     "l": [
      [
-      "머니투데이",
-      "https://www.mt.co.kr/stock/2026/12/09/2026120915511056128"
+      "미디어펜",
+      "https://www.mediapen.com/news/view/1143935"
      ],
      [
-      "이슈온",
-      "https://www.issueon.co.kr/news/articleView.html?idxno=14590"
+      "아시아포커스",
+      "https://www.asiafocus.co.kr/ko-kr/articles/2788"
+     ],
+     [
+      "위키트리",
+      "https://www.wikitree.co.kr/articles/1182155"
      ]
     ]
    },
    {
-    "h": "[수요일] 삼성전자 -2.46%·SK하이닉스 -3.23%…전기전자 -2.54% vs 제약 +2.84%·운송창고 +2.20%, 상승 475종목 vs 하락 390종목으로 업종 차별화",
+    "h": "[목요일] 삼성전자 +2.47%(18만6,900원)·SK하이닉스 +3.17%(126만8,000원): 브로드컴 호실적(AI 반도체 매출 +245%)·엔비디아 회계 불확실성 완화",
     "l": [
      [
-      "이슈온",
-      "https://www.issueon.co.kr/news/articleView.html?idxno=14590"
+      "뉴데일리",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050274.html"
      ],
      [
-      "공감신문",
-      "https://gokorea.kr/news/articleView.html?idxno=888753"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 삼성전자, 美 데이터센터 냉각업체 모덱서스 약 19조원(144.6억달러) 현금 인수…역대 최대 M&A, 내년 3분기 종결 목표·삼성공조 상한가",
-    "l": [
-     [
-      "한국경제",
-      "https://www.hankyung.com/article/202612098345i"
+      "여성경제신문",
+      "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262181"
      ],
      [
       "서울경제",
-      "https://www.sedaily.com/article/20124433"
-     ],
-     [
-      "뉴스스페이스",
-      "https://www.newsspace.kr/news/article.html?no=17190"
+      "https://m.sedaily.com/article/20125274"
      ]
     ]
    },
    {
-    "h": "[수요일] 원/달러 0.3원 내린 1,319.9원 주간 마감: 장중 1,325.8원까지 올랐다가 외국인 순매도 전환에 1,317.1원까지 하락",
+    "h": "[목요일] 선물·옵션 동시만기일·미 CPI 경계 속 외국인 순매도 지속…대신증권 \"추세적 투자심리 회복 단정은 이르다\"",
     "l": [
+     [
+      "서울경제",
+      "https://m.sedaily.com/article/20125274"
+     ],
+     [
+      "뉴데일리",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050274.html"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 원/달러 1.3원 오른 1,321.2원 주간 마감: 1,320.5원 출발해 1,315.9원까지 하락 후 저가 매수·수입업체 결제 수요에 반등",
+    "l": [
+     [
+      "서울파이낸스",
+      "https://www.seoulfn.com/news/articleView.html?idxno=645497"
+     ],
+     [
+      "베타뉴스",
+      "https://www.betanews.net/article/view/beta202612100146"
+     ],
      [
       "뉴스1(네이트)",
-      "https://m.news.nate.com/view/20261209n26123"
-     ],
-     [
-      "서울경제",
-      "https://m.sedaily.com/article/20124732"
-     ],
-     [
-      "연합뉴스(미주한국일보)",
-      "https://www.koreatimes.com/article/11634629"
+      "https://m.news.nate.com/view/20261210n26685"
      ]
     ]
    }
   ],
   "gl": [
    {
-    "h": "[수요일] FOMC 25bp 인상(4.00~4.25%, 12-0 만장일치): 올해 두 번째 인상, 2027년 추가 긴축 시사",
+    "h": "[목요일] 뉴욕증시 AI 자금난·고물가 우려에 폭락: 다우 49,148.59(-3.13%, 1,586.58p, 11/5 이후 최대 낙폭), S&P500 7,046.57(-2.91%), 나스닥 23,334.34(-3.03%), S&P500 중 474종목 하락",
     "l": [
      [
-      "CNBC",
-      "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      "Meyka",
+      "https://meyka.com/blog/stock-market-sell-off/"
      ],
      [
-      "Yahoo Finance",
-      "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 점도표 2027년 말 중간값 4.6%(9월 4.1%)=추가 2회 인상, 18명 중 17명이 현 수준보다 높게 전망·8명은 3회 인상",
-    "l": [
-     [
-      "investingLive",
-      "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/"
+      "Swingfolio",
+      "https://swingfolio.com/daily/us/2026-12-10/afternoon"
      ],
-     [
-      "Greenleaf Trust",
-      "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 워시 의장 기자회견: 인플레이션 여전히 높다, 트럼프 압박과 무관한 결정, 점도표 등 소통 방식은 2027년 변경 예고(사전 공지)",
-    "l": [
-     [
-      "CNBC",
-      "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
-     ],
-     [
-      "Yahoo Finance",
-      "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 뉴욕증시 FOMC 후 급등락 끝 보합 마감: S&P500 장중 -1.4%→ 낙폭 전부 만회, 다우 50,735.17(-0.01%), S&P500 7,258.07(+0.01%), 나스닥 24,063.38(+0.16%)",
-    "l": [
-     [
-      "AP(Local10)",
-      "https://www.local10.com/business/2026/12/09/wall-street-swings-sharply-on-worries-about-interest-rates-but-ends-nearly-exactly-where-it-began/"
-     ],
-     [
-      "서울경제(영문)",
-      "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 마이크론 +11%: CHIPS법 관련 자사주 매입 제한 해제 기대…엔비디아 +2.28%, 브로드컴 +1.39%, TSMC +1.12%",
-    "l": [
-     [
-      "CNBC",
-      "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
-     ],
-     [
-      "서울경제(영문)",
-      "https://en.sedaily.com/world/2026/12/10/wall-street-swings-on-fed-rate-hike-micron-jumps-11-percent"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 엔비디아 10-Q 최종 기한 내 제출: 대만 납품 관련 과징금 가능성·네오클라우드 고객 자금조달 지연·메가스피드 수사 공시, 젠슨 황 기본급 $1로 삭감",
-    "l": [
      [
       "Bloomberg",
-      "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
-     ],
-     [
-      "Yahoo Finance(Investing.com)",
-      "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-222043028.html"
+      "https://bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
      ]
     ]
    },
    {
-    "h": "[수요일] 달러인덱스 104.61(-0.14%), 미 10년 금리 5% 하회(약 4.94~4.95%), 금 +2.3%, 비트코인 5만달러 회복",
+    "h": "[목요일] 미 11월 CPI 전월비 -0.1%(휘발유 -8.6%, 5개월 만에 하락)·전년비 3.7%, 근원 CPI 전월비 +0.2%·전년비 2.9%…예상 부합했으나 근원 3개월 연율 3.6%",
     "l": [
      [
-      "investingLive",
-      "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/"
+      "CNBC",
+      "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
      ],
      [
-      "Babypips",
-      "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+      "Axios",
+      "https://axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+     ],
+     [
+      "Briefs",
+      "https://www.briefs.co/news/november-cpi-falls-0-1-core-inflation-2-9/"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 엔비디아 후원 네오클라우드 엔스케일, 앤트로픽용 웨스트버지니아 데이터센터 건설 일시 중단(\"관리된 램프다운\"), 2027년 1분기 재개 목표·엔비디아 신용보증 협상 지연",
+    "l": [
+     [
+      "Yahoo Finance",
+      "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
+     ],
+     [
+      "CNBC",
+      "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] AI 인프라주 급락: 엔비디아 -5.46%(연중 신저점 근접)·네비우스 -9.87%·캐터필러 -7.77%(엔스케일 발전기 주문 노출), 필라델피아 반도체 -4.69%, 젠슨 황 CEO 미 하원 비공개 청문회",
+    "l": [
+     [
+      "CNBC",
+      "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+     ],
+     [
+      "Swingfolio",
+      "https://swingfolio.com/daily/us/2026-12-10/afternoon"
+     ],
+     [
+      "Bloomberg",
+      "https://bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 미 30년 국채 입찰 5.300%(발행 전 5.289%보다 1.1bp 높게 낙찰·2024년 이후 7번째 테일), 응찰률 2.57배로 수요는 견조…국채 금리는 증시 급락에 하락(2년 4.75%, 10년 4.91%, 30년 5.28%)",
+    "l": [
+     [
+      "TheStreet",
+      "https://pro.thestreet.com/stock-market-today/2026-12-10"
+     ],
+     [
+      "CNBC",
+      "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 연준 내년 1월 25bp 추가 인상 확률 약 80%: 불러드 \"1월 인상은 박빙\"…FOMC 점도표 중간값은 2027년 말 4.6%(추가 2회 인상)",
+    "l": [
+     [
+      "Briefs",
+      "https://www.briefs.co/news/november-cpi-falls-0-1-core-inflation-2-9/"
+     ],
+     [
+      "Yahoo Finance",
+      "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html"
+     ]
+    ]
+   },
+   {
+    "h": "[금요일] 미 연방정부 예산 시한 12월 11일 자정(미 동부시간): 합의 불발 시 12일 셧다운 개시 가능",
+    "l": [
+     [
+      "Yahoo News",
+      "https://yahoo.com/news/politics/articles/government-shutdown-dec-2026-deadline-135457530.html"
      ]
     ]
    }
   ]
  },
  "summary": [
-  "코스피는 5,260.88(-1.27%), 코스닥은 724.63(-0.67%)로 하락 마감했습니다. FOMC 결과 발표를 앞둔 경계감과 AI 관련 악재 속에 코스피는 5,241.31(-1.63%)로 출발해 장중 내내 약세였고, 외국인이 4거래일 연속 순매도(9,200억원대, 누적 약 3.5조원)하고 기관도 약 3,720억원을 팔았으며 개인이 약 3,440억원을 순매수했습니다(기타법인 약 9,490억원 순매수). 삼성전자 -2.46%, SK하이닉스 -3.23% 등 반도체가 지수를 끌어내렸고 제약·운송 등 비반도체는 강세였습니다. 삼성전자는 미국 데이터센터 냉각업체 모덱서스를 약 19조원에 인수한다고 발표했고(역대 최대 M&A) 삼성공조는 상한가를 기록했습니다. 3분기 GDP는 전기 대비 1.1%(속보치 대비 상향)였으나 민간소비는 4년 반 만에 역성장했습니다. 원/달러는 0.3원 내린 1,319.9원에 마감했고, 중국은 상해종합 3,635.07(-0.12%), 심천성분 10,667.45(-0.94%)로 약세였습니다.",
-  "연준은 12월 FOMC에서 금리를 25bp 올려 4.00~4.25%로 인상했습니다(12-0 만장일치, 올해 두 번째 인상). 점도표의 2027년 말 중간값은 4.6%로 9월(4.1%) 대비 올라 추가 2회 인상을 시사했고 18명 중 17명이 현 수준보다 높은 금리를 전망했습니다. 워시 의장은 인플레이션이 높다고 평가하면서도 트럼프 대통령의 압박과 무관한 결정이라고 밝혔고, 점도표 등 소통 방식은 2027년 바뀔 것이라고 예고했습니다. 뉴욕증시는 발표 직후 S&P500이 장중 1.4% 하락했으나 낙폭을 모두 만회해 보합 마감했습니다(다우 50,735.17 -0.01%, S&P500 7,258.07 +0.01%, 나스닥 24,063.38 +0.16%). 마이크론은 CHIPS법 관련 자사주 매입 제한 해제 기대에 +11% 급등했고 엔비디아도 10-Q를 최종 기한 내 제출해 +2.28% 올랐습니다. 브로드컴(+1.39%), TSMC(+1.12%) 등 반도체가 지수를 지지했고 대형주 상당수와 소프트웨어주는 약세였습니다.",
-  "미 10년 금리는 FOMC 후 5% 아래(약 4.94~4.95%)로 내려왔고 달러인덱스는 104.61(-0.14%)로 장중 반등분을 반납했습니다. 금은 +2.3% 급등했고 비트코인은 5만달러를 회복했으며 WTI는 82.01달러(-0.34%)였습니다. 오늘은 한국 선물·옵션 동시만기일이어서 장 초반 수급 변동이 예상되고, 미 11월 CPI(오늘 밤 22:30 한국시간 발표)와 브로드컴 실적 등이 이어집니다. 외국인 순매도 지속 여부가 연말 증시의 핵심 변수입니다."
+  "코스피는 5,351.09(+1.71%), 코스닥은 733.78(+1.26%)로 하루 만에 반등했습니다. 브로드컴의 호실적(AI 반도체 매출 +245%)과 엔비디아 회계 불확실성 완화로 코스피는 5,424.23(+3.10%)에 갭상승 출발해 장중 5,445.97까지 올랐지만, 외국인이 5거래일 연속 순매도(약 4,400~4,570억원)하고 개인도 약 6,910억원을 팔아 상승폭이 줄었습니다. 기관 약 1,870억원과 기타법인 약 9,440억원이 순매수로 받쳤고, 삼성전자 +2.47%, SK하이닉스 +3.17% 등 반도체 대형주가 지수를 이끌었습니다. 이날은 선물·옵션 동시만기일이었고, 원/달러는 1.3원 오른 1,321.2원에 마감했습니다(장중 1,315.9원). 중국은 상해종합 3,652.71(+0.49%), 심천성분 10,795.10(+1.20%)로 올랐습니다.",
+  "미국 증시는 AI 자금조달 우려와 높은 물가가 겹치며 폭락했습니다. 다우 49,148.59(-3.13%), S&P500 7,046.57(-2.91%), 나스닥 23,334.34(-3.03%)로 마감했고 다우는 하루 1,586.58포인트 내려 11월 5일 이후 최대 낙폭이었으며 S&P500 종목의 474개가 하락했습니다. 엔비디아가 후원하는 네오클라우드 엔스케일이 앤트로픽용 웨스트버지니아 데이터센터 건설을 자금난으로 일시 중단하면서 엔비디아 -5.46%, 네비우스 -9.87%, 캐터필러 -7.77%, 필라델피아 반도체 -4.69% 등 AI 인프라주가 급락했고, VIX는 26.23(+26.5%)으로 급등했습니다. 11월 CPI는 전월비 -0.1%(휘발유 -8.6%, 5개월 만에 하락), 전년비 3.7%, 근원 전년비 2.9%로 예상에 부합했지만 높은 인플레이션이 연준의 추가 긴축 경계를 키웠습니다. S&P500 업종은 소재(-3.93%), 정보기술(-3.82%), 산업재(-3.63%)가 가장 부진했고 필수소비재(-1.57%)가 상대적으로 선방했습니다. 브로드컴(+1.99%)은 실적 호조로 올랐습니다.",
+  "미 국채금리는 증시 급락에 안전자산 선호가 붙어 2년 4.75%, 10년 4.91%, 30년 5.28%로 모두 약 4bp 하락했습니다. 30년 국채 입찰은 5.300%로 발행 전 거래금리보다 1.1bp 높게 낙찰됐지만 응찰률 2.57배로 수요는 견조했습니다. 달러인덱스는 105.68(+0.98%)로 21개월 최고치를 경신했고 달러/엔은 한때 161.74엔까지 올랐으며, 금은 -1.47%(3,745.80달러), WTI는 81.91달러(-0.12%)였습니다. 연준의 내년 1월 25bp 추가 인상 확률은 약 80%로 반영돼 있습니다. 오늘은 미 연방정부 예산 시한(미 동부시간 11일 자정)을 앞둔 셧다운 여부와 연준 인사 발언에 주목해야 하고, 다음 주에는 오라클(14일)·마이크론(17일) 실적이 이어집니다."
  ]
 }
