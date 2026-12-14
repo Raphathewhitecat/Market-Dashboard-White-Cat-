@@ -1,228 +1,215 @@
 {
- "title": "2026.12.11 Daily 시황",
+ "title": "2026.12.14 Daily 시황",
  "news": {
   "kr": [
    {
-    "h": "[금요일] 코스피 5,064.32(-5.36%)·코스닥 707.88(-3.53%) 급락: 5,139.76(-3.95%) 갭하락 출발, 개장 7분 만에 매도 사이드카…12/4(-5.01%)에 이어 2주 연속 '검은 금요일'",
+    "h": "[월요일] 코스피 5,131.24(+1.32%)·코스닥 734.17(+3.71%) 반등: 5,163.16(+1.95%) 출발, 장중 5,192.72까지 올랐으나 외국인 매도에 상승폭 축소",
     "l": [
      [
       "서울신문",
-      "https://seoul.co.kr/news/economy/2026/12/11/20261211500223"
+      "https://seoul.co.kr/news/economy/securities/2026/12/14/20261214500235"
      ],
      [
-      "뉴스1",
-      "https://www.news1.kr/finance/general-stock/6384240"
+      "위클리오늘",
+      "http://www.weeklytoday.com/news/articleView.html?idxno=805460"
      ],
      [
-      "한국면세뉴스",
-      "https://www.kdfnews.com/news/articleView.html?idxno=192171"
+      "한국경제TV",
+      "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140136"
      ]
     ]
    },
    {
-    "h": "[금요일] 외국인 코스피 2조6,909억원 순매도(11/5 이후 최대, 6거래일 연속)·기관 5,392억원 순매도 vs 개인 2조3,549억원 순매수, 코스닥도 외국인 2,442억원 순매도",
+    "h": "[월요일] 외국인 코스피 9,643억원 순매도(7거래일 연속, 4일 이후 누적 약 7.7조원)·기관 4,183억원 순매수, 코스닥은 외국인 1,436억원·기관 848억원 동반 순매수",
     "l": [
      [
       "위클리오늘",
-      "http://www.weeklytoday.com/news/articleView.html?idxno=805322"
+      "http://www.weeklytoday.com/news/articleView.html?idxno=805460"
      ],
      [
-      "아주경제",
-      "https://www.ajunews.com/view/20261211153840200"
+      "오피니언뉴스",
+      "http://www.opinionnews.co.kr/news/articleView.html?idxno=148335"
      ],
      [
-      "한국면세뉴스",
-      "https://www.kdfnews.com/news/articleView.html?idxno=192171"
+      "뉴데일리",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450301.html"
      ]
     ]
    },
    {
-    "h": "[금요일] 반도체·금융주 급락(SK하이닉스 -8.12%·삼성전자 -5.89%·하나금융 -9.16%), 전 업종 하락…12/1~10 반도체 수출 +243.8%에도 AI 자금조달·긴축 우려가 압도",
+    "h": "[월요일] 코스닥 바이오·2차전지 급등(알테오젠 +8%), 코스피는 삼성SDI +6.62%·SK하이닉스 +2.32%, 삼성전자 강보합…국제유가 하락·미 기술주 반등이 매수 재료",
     "l": [
+     [
+      "뉴데일리",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450301.html"
+     ],
+     [
+      "오피니언뉴스",
+      "http://www.opinionnews.co.kr/news/articleView.html?idxno=148335"
+     ],
+     [
+      "스마트경제",
+      "https://www.smartbizn.com/news/articleView.html?idxno=162435"
+     ]
+    ]
+   },
+   {
+    "h": "[월요일] 원/달러 5.4원 내린 1,322.3원 주간 마감: 1,328.5원 출발 후 1,318.5원까지 하락, 유가 급락·미 기술주 반등·수출업체 연말 달러 매도",
+    "l": [
+     [
+      "SBS",
+      "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892279"
+     ],
      [
       "뉴스1",
-      "https://www.news1.kr/finance/general-stock/6384240"
+      "https://www.news1.kr/finance/market-exr/6386304"
      ],
+     [
+      "서울파이낸스",
+      "https://www.seoulfn.com/news/articleView.html?idxno=645759"
+     ]
+    ]
+   },
+   {
+    "h": "[월요일] 중국 증시 소폭 상승: 상해종합 3,632.59(+0.10%)·선전성분 10,748.88(+0.60%), 시진핑 방미·미중 정상회담 기대에 자동차주 급등",
+    "l": [
      [
       "아주경제",
-      "https://www.ajunews.com/view/20261211153840200"
-     ],
-     [
-      "제이케이엔(JKN)",
-      "https://news.jkn.co.kr/post/1161713"
+      "https://www.ajunews.com/view/20261214155814490"
      ]
     ]
    },
    {
-    "h": "[금요일] 코스피 주간 -3.38%(5,241.55→5,064.32), 외국인 주간 약 5조8천억원 순매도·기타법인(자사주) 약 4조6천억원 순매수",
+    "h": "[월요일] 이번 주 변수: SK하이닉스 20조원 자사주 매입 15일 전후 종료, 미 PPI(15일)·소매판매(16일), ECB(17일)·BOJ(18일), 오라클·마이크론 실적",
     "l": [
      [
-      "뉴스1",
-      "https://www.news1.kr/finance/general-stock/6384317"
-     ],
-     [
-      "제이케이엔(JKN)",
-      "https://news.jkn.co.kr/post/1161713"
-     ]
-    ]
-   },
-   {
-    "h": "[금요일] 원/달러 6.5원 오른 1,327.7원 주간 마감: 1,334.0원 출발, 위험회피·외국인 주식 매도에 상승",
-    "l": [
-     [
-      "서울경제",
-      "https://www.sedaily.com/article/20125734"
-     ],
-     [
-      "직썰",
-      "https://www.ziksir.com/news/articleView.html?idxno=156731"
-     ]
-    ]
-   },
-   {
-    "h": "[금요일] 중국 증시 동반 하락: 상해종합 3,629.10(-0.65%)·선전성분 10,684.36(-1.03%)·커촹50 -2.82%, 미 추가 긴축 우려…중앙경제공작회의 소비 부양 기대로 소비주 강세",
-    "l": [
-     [
-      "뉴스핌",
-      "https://www.newspim.com/news/view/20261211000912"
-     ],
-     [
-      "아주경제",
-      "https://www.ajunews.com/view/20261211160110252"
-     ],
-     [
-      "뉴시스(네이트)",
-      "https://m.news.nate.com/view/20261211n24955"
-     ]
-    ]
-   },
-   {
-    "h": "[월요일] 이번 주 코스피 변수: G20·미중 정상회담(14~15일), 미 PPI(15일)·소매판매(16일), ECB(17일)·BOJ(18일), 오라클·마이크론 실적, SK하이닉스 자사주 매입 종료",
-    "l": [
-     [
-      "뉴스핌",
-      "https://www.newspim.com/news/view/20261211000802"
+      "헤럴드경제",
+      "https://biz.heraldcorp.com/article/10967115"
      ],
      [
       "디지털타임스",
       "https://www.dt.co.kr/article/12100291"
-     ],
-     [
-      "헤럴드경제",
-      "https://biz.heraldcorp.com/article/10967115"
      ]
     ]
    }
   ],
   "gl": [
    {
-    "h": "[금요일] 뉴욕증시 혼조 반등: 다우 48,993.88(-0.31%), S&P500 7,066.17(+0.28%), 나스닥 23,587.96(+1.09%), 필라델피아 반도체 +4.24%",
+    "h": "[월요일] 뉴욕증시 상승 출발 후 반락: 다우 48,499.55(-1.01%), S&P500 6,984.58(-1.15%), 나스닥 23,308.75(-1.18%)…나스닥 장중 +1.4%까지 올랐다 하락 전환",
     "l": [
      [
       "CNBC",
-      "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
      ],
      [
-      "서울경제 영문",
-      "https://en.sedaily.com/world/2026/12/12/oil-plunges-6-percent-on-netanyahu-exit-nasdaq-gains-1"
+      "AP(Yahoo Finance)",
+      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
      ],
      [
-      "Closing Look",
-      "https://closinglook.substack.com/p/friday-december-11-2026"
+      "Invezz",
+      "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/"
      ]
     ]
    },
    {
-    "h": "[금요일] 미국 증시 주간 하락: S&P500 약 -3.2%, 다우 약 -3.5%, 나스닥 약 -2.5%, 러셀2000 -4.6% (목요일 급락분 일부만 회복)",
+    "h": "[월요일] 금융주 약세 지속(은행주 기록적 연속 하락), S&P500은 12월 들어 -4.4%, 52주 이동평균 아래",
     "l": [
      [
-      "Eurasia Business News",
-      "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
+      "CNBC",
+      "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+     ],
+     [
+      "TheStreet",
+      "https://pro.thestreet.com/stock-market-today/2026-12-14"
+     ]
+    ]
+   },
+   {
+    "h": "[월요일] 엔비디아 -3.07%: 미 상원의원들이 러트닉 상무장관에 대중국 AI칩 수출 라이선스 취소 요구, AI 투자 자금조달 불안 지속",
+    "l": [
+     [
+      "Invezz",
+      "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/"
+     ],
+     [
+      "Newsquawk",
+      "https://stocknow.ai/en/breaking-news/ockz4762tzw1kxp3fb7pq3bj/newsquawk-us-market-wrap-stocks-slide-and-treasuries-gain-amid-lingering-ai-conc"
+     ]
+    ]
+   },
+   {
+    "h": "[월요일] 오라클 2분기(장 마감 후): 매출 221억달러(+38%)·클라우드 매출 143억달러(+80%)·OCI +146%, 잉여현금흐름 -244억달러, 시간외 +4~6%",
+    "l": [
+     [
+      "CNBC",
+      "https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
      ],
      [
       "Company Chronicle",
-      "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      "https://thecompanychronicle.com/story/oracle-q2-results-cash-burn-backlog-december-14-2026"
+     ],
+     [
+      "오라클 IR",
+      "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
      ]
     ]
    },
    {
-    "h": "[금요일] 국제유가 6% 안팎 급락, WTI 77달러·브렌트 84~85달러대로 8월 이후 최저: 미 하원 이란전쟁 제한 결의안 213-208 가결, 네타냐후 총리 퇴진",
+    "h": "[월요일] 머살렘 세인트루이스 연은 총재 \"봄까지 몇 차례 추가 인상 필요, 근원물가 3.5% 근접\"…연준 1월 인상 확률 약 75%",
     "l": [
      [
-      "로이터(AOL)",
-      "https://www.aol.com/articles/oil-falls-us-house-vote-020045000.html"
+      "TheStreet",
+      "https://pro.thestreet.com/stock-market-today/2026-12-14"
      ],
      [
-      "Yahoo Finance",
-      "https://finance.yahoo.com/energy/articles/oil-prices-plummet-netanyahus-ousting-130009957.html"
+      "FX Daily Report",
+      "https://fxdailyreport.com/us-dollar-strengthens-again-on-hawkish-federal-reserve-stance/"
      ],
      [
-      "서울경제 영문",
-      "https://en.sedaily.com/world/2026/12/12/oil-plunges-6-percent-on-netanyahu-exit-nasdaq-gains-1"
+      "Newsquawk",
+      "https://stocknow.ai/en/breaking-news/ockz4762tzw1kxp3fb7pq3bj/newsquawk-us-market-wrap-stocks-slide-and-treasuries-gain-amid-lingering-ai-conc"
      ]
     ]
    },
    {
-    "h": "[금요일] 반도체·항공주 급반등(브로드컴 +8.7%·마이크론 +6.6%), 에너지주 약세, 엔스케일발 자금조달 우려로 네오클라우드는 추가 하락",
+    "h": "[월요일] 미 국채금리 하락(10년물 4.85%, 2년물 4.72%, 30년물 5.24%), 달러인덱스 +0.4%로 21개월 고점, 금 -1.7%",
     "l": [
      [
-      "First Feed News",
-      "https://firstfeednews.com/2026/12/11/market-closing-bell-dec-11-2026/"
+      "CNBC",
+      "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
      ],
      [
-      "Closing Look",
-      "https://closinglook.substack.com/p/friday-december-11-2026"
+      "TheStreet",
+      "https://pro.thestreet.com/stock-market-today/2026-12-14"
      ],
      [
-      "디지털타임스",
-      "https://www.dt.co.kr/article/12100291"
+      "FX Daily Report",
+      "https://fxdailyreport.com/us-dollar-strengthens-again-on-hawkish-federal-reserve-stance/"
      ]
     ]
    },
    {
-    "h": "[금요일] 연준 인사 매파 발언 잇따라: 월러 \"1월 인상 지지·추가 인상 여지\", 쿡 \"최소 2~3차례 추가 인상 필요\", 1월 인상 확률 70%대 중후반~80%",
+    "h": "[월요일] G20 마이애미 개막·시진핑 도착: 1/10 만료 미중 무역휴전 연장 주목, 백악관은 발표 기대 낮춰…시진핑 \"무역불균형은 협력으로 해결\"",
     "l": [
      [
-      "Yahoo Finance",
-      "https://finance.yahoo.com/economy/policy/article/feds-waller-fomc-locked-in-hawkish-signal-for-january-hike-matching-a-half-point-move-204128023.html"
+      "SCMP",
+      "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
      ],
      [
-      "Global Eye 24",
-      "https://globaleye24.com/news/cook-says-two-or-three-more-rate-hikes-are-needed-4936"
-     ]
-    ]
-   },
-   {
-    "h": "[금요일] 미 10년물 금리 4.882%(-4.6bp), 주간 약 14bp 하락…유가 급락에 인플레 우려 완화, 달러인덱스는 주간 기준 7주 연속 상승",
-    "l": [
-     [
-      "Investrade",
-      "https://investrade.com/market-review-december-11-2026/"
+      "Outlook India",
+      "https://www.outlookindia.com/international/g20-summit-2026-modi-trump-trade-deal-xi-jinpings-us-visit-putin-zelenskyy-tensions-on-cards"
      ],
      [
-      "Eurasia Business News",
-      "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
-     ]
-    ]
-   },
-   {
-    "h": "[금요일] 미 상원 임시예산안 82-14 통과, 12일 셧다운 위기 모면…연방정부 자금 내년 3월 19일까지 연장(트럼프 서명 예정)",
-    "l": [
-     [
-      "NPR",
-      "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
-     ],
-     [
-      "PBS(AP)",
-      "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown"
+      "PiQ Markets",
+      "https://piqmarkets.com/story/xi-and-trump-split-on-tariffs-as-g20-summit-opens-in-miami"
      ]
     ]
    }
   ]
  },
  "summary": [
-  "코스피는 5,064.32(-5.36%), 코스닥은 707.88(-3.53%)로 급락했습니다. 간밤 미국 증시 폭락(AI 자금조달 불안·고물가에 따른 추가 긴축 우려)을 받아 코스피는 5,139.76(-3.95%)에 갭하락 출발했고 개장 7분 만에 매도 사이드카가 발동됐으며, 12/4(-5.01%)에 이어 2주 연속 금요일에 5%대 낙폭을 기록했습니다. 외국인이 코스피에서 2조6,909억원(11/5 이후 최대, 6거래일 연속)을 순매도하고 기관도 5,392억원을 팔았으며 개인이 2조3,549억원을 순매수했습니다. SK하이닉스 -8.12%, 삼성전자 -5.89%, 하나금융 -9.16% 등 전 업종이 하락했고, 12/1~10 반도체 수출이 전년 대비 243.8% 늘어 역대 최대였음에도 심리 불안이 낙폭을 키웠습니다. 중국은 상해종합 3,629.10(-0.65%), 선전성분 10,684.36(-1.03%), 커촹50 -2.82%로 하락했는데, 미 추가 긴축 우려가 부담이었고 중앙경제공작회의의 소비 부양 기대로 소비주는 강세였습니다. 원/달러는 6.5원 오른 1,327.7원에 마감했습니다.",
-  "미국 증시는 목요일 폭락 뒤 혼조로 반등했습니다. 다우 48,993.88(-0.31%), S&P500 7,066.17(+0.28%), 나스닥 23,587.96(+1.09%)로 마감했고, 필라델피아 반도체 지수가 +4.24%로 급반등하며 브로드컴(+8.7%)과 마이크론(+6.6%)이 상승을 이끌었습니다. 미 하원의 이란전쟁 제한 결의안 가결(213-208)과 네타냐후 총리 퇴진으로 지정학적 위험 프리미엄이 줄어 국제유가가 6% 안팎 급락(WTI 77달러, 브렌트 84~85달러, 8월 이후 최저)하면서 항공주가 급등하고 에너지주는 약세를 보였습니다. 반면 엔스케일발 AI 인프라 자금조달 우려로 네오클라우드 업종은 추가 하락했고, VIX는 23.25(-11.4%)로 내렸습니다. 주간으로는 다우 약 -3.5%, S&P500 약 -3.2%, 나스닥 약 -2.5%로 2주 연속 하락했습니다. 미 상원이 임시예산안을 82-14로 통과시켜 셧다운 위기는 모면했습니다(내년 3월 19일까지 연장).",
-  "미 10년물 금리는 4.882%(-4.6bp)로 유가 급락에 따른 인플레 우려 완화로 주간 약 14bp 내렸고, 2년물은 4.74~4.76%, 30년물은 5.26~5.27%, 10년-2년 금리차는 약 14bp였습니다. 달러인덱스는 21개월 고점 뒤 소폭 하락했지만 주간 기준 7주 연속 올랐고, COMEX 금 선물은 3,743.70달러(-0.06%)로 한 주간 약 1% 내렸습니다. 연준 인사들의 매파적 발언이 이어져 월러 이사는 1월 인상 지지 입장을, 쿡 이사는 최소 2~3차례 추가 인상 필요성을 밝혔고 1월 인상 확률은 70%대 중후반~80%로 반영됐습니다. 오늘은 미 마이애미 G20 정상회의(14~15일)가 열려 미중 정상회담과 무역휴전 연장 여부가 관심이며, 트럼프 대통령은 휴전을 연장할 것이라고 밝혔습니다. 이번 주에는 오라클(15일 새벽)·마이크론(18일 새벽) 실적, 미 PPI(15일)·소매판매(16일), ECB·영란은행(17일)과 BOJ(18일) 회의가 이어지고, SK하이닉스 20조원 규모 자사주 매입이 15일 전후 종료될 전망이라 수급 변화도 관건입니다."
+  "코스피는 5,131.24(+1.32%), 코스닥은 734.17(+3.71%)로 반등했습니다. 지난 금요일 미국 반도체주 반등과 국제유가 급락에 힘입어 코스피는 5,163.16(+1.95%)에 출발해 장중 5,192.72까지 올랐지만, 외국인이 7거래일 연속 9,643억원을 순매도(4일 이후 누적 약 7.7조원)해 상승폭이 줄었고 기관이 4,183억원을 순매수해 방어했습니다. 개인은 3,922억원을 순매도했습니다. 코스닥은 외국인(1,436억원)과 기관(848억원)이 동반 순매수하며 바이오·2차전지가 급등을 이끌었고(알테오젠 +8%), 코스피에서는 삼성SDI +6.62%, SK하이닉스 +2.32%가 올랐으며 삼성전자는 강보합에 그쳤습니다. 중국은 시진핑 주석의 방미와 미중 정상회담 기대로 상해종합 3,632.59(+0.10%), 선전성분 10,748.88(+0.60%)로 소폭 올랐고 자동차주가 급등했습니다. 원/달러는 유가 하락, 미 기술주 반등, 수출업체의 연말 달러 매도로 5.4원 내린 1,322.3원에 마감했습니다.",
+  "미국 증시는 상승 출발했다가 반락했습니다. 다우 48,499.55(-1.01%), S&P500 6,984.58(-1.15%), 나스닥 23,308.75(-1.18%)로 마감했고, 나스닥은 장중 1.4%까지 올랐다가 하락 전환했습니다. 고금리 우려로 금융주 약세가 이어져 은행주가 기록적인 연속 하락을 보였고, S&P500은 12월 들어 4.4% 내려 52주 이동평균 아래에 머물렀습니다. AI 인프라 자금조달 불안도 이어졌으며, 엔비디아는 미 상원의원들이 러트닉 상무장관에게 대중국 수출 라이선스 취소를 요구했다는 소식에 3.07% 내렸습니다. 장 마감 후 오라클은 매출 221억달러(+38%), 클라우드 매출 143억달러(+80%), 클라우드 인프라(OCI) +146%로 예상을 웃돌았고 시간외에서 4~6% 올랐지만, 설비투자로 잉여현금흐름이 244억달러 적자였습니다.",
+  "미 국채금리는 증시 하락에 안전자산 선호가 붙어 10년물 4.85%, 2년물 4.72%, 30년물 5.24%로 약 4bp씩 내렸습니다. 달러인덱스는 105.9(+0.4%)로 21개월 고점을 경신했고, 금은 1.7% 내린 3,680달러대, WTI는 77달러대 중반으로 소폭 반등했습니다. 연준에서는 머살렘 세인트루이스 연은 총재가 \"봄까지 몇 차례 추가 인상이 필요하다\"고 밝혔고 1월 인상 확률은 약 75%로 반영돼 있습니다. 오늘은 마이애미 G20 정상회의 이틀째로 1월 10일 만료되는 미중 무역휴전 연장 여부가 관심이며(백악관은 발표 기대를 낮춤), 미 11월 PPI(밤)가 발표됩니다. SK하이닉스 자사주 매입이 15일 전후 종료될 전망이라 수급 변화도 관건이고, 이어서 소매판매(16일), ECB·영란은행(17일), BOJ(18일), 마이크론 실적(한국시간 18일 새벽)이 예정돼 있습니다."
  ]
 }
