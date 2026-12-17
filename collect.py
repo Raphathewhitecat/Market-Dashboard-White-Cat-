@@ -114,7 +114,7 @@ for name, sym, dec in (("WTI ($/배럴)", "CL=F", 1), ("금 ($/oz)", "GC=F", 1),
     except Exception:
         warn.append(name); put(name, "—")
 
-# 2) FRED: 미국 금리·스프레드 (%)
+# 2) FRED: 미국 금리 (%)
 def fred(series):
     u = "https://api.stlouisfed.org/fred/series/observations"
     r = requests.get(u, params=dict(series_id=series, api_key=os.environ["FRED_API_KEY"], file_type="json",
@@ -194,15 +194,6 @@ for name, tcol, sid, ysym, ssym in (("미국채 2년", "2 Yr", "DGS2", "2YY=F", 
                                     ("미국채 30년", "30 Yr", "DGS30", "^TYX", "30usy.b")):
     try:
         us_yield(name, tcol, sid, ysym, ssym)
-    except Exception as e:
-        warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
-
-for name, sid in (("미 회사채 스프레드", "BAMLC0A0CM"), ("미 하이일드 스프레드", "BAMLH0A0HYM2")):
-    try:
-        a, b, ld = fred(sid)
-        print(name, "FRED last:", ld, a, "expected:", EXP)
-        if ld < EXP: warn.append(f"{name}: 최신 아님({ld:%m/%d})")
-        put(name, f"{a:.2f}%", sign(a - b), f"{abs(a-b)*100:.0f}bp")
     except Exception as e:
         warn.append(f"{name}: {str(e)[:40]}"); put(name, "—")
 
