@@ -1,189 +1,202 @@
 {
- "title": "2026.12.16 Daily 시황",
+ "title": "2026.12.17 Daily 시황",
  "news": {
   "kr": [
    {
-    "h": "[수요일] 코스피 5,039.69(+0.59%) 반등 마감: 미국 긴축 우려에 4,883.31(-2.53%) 출발·장중 4,862.12까지 밀렸다가 오전 5,000선 회복, 코스닥은 732.52(-1.08%) 하락",
+    "h": "[목요일] 코스피 5,153.66(+2.26%) 3거래일 만에 5,100선 회복(5,192.30·+3.03% 출발), 코스닥 743.46(+1.49%) 상승 마감",
     "l": [
      [
-      "아주경제",
-      "https://www.ajunews.com/view/20261216161212853"
+      "대한경제",
+      "https://www.dt.co.kr/article/12101220"
      ],
      [
-      "투데이코리아",
-      "https://www.todaykorea.co.kr/news/articleView.html?idxno=410481"
+      "한국경제",
+      "https://www.hankyung.com/article/202612176743i"
      ],
      [
-      "스트레이트뉴스",
-      "https://www.straightnews.co.kr/news/articleView.html?idxno=317812"
+      "파이낸셜뉴스",
+      "https://www.fnnews.com/news/202612171556334713"
      ]
     ]
    },
    {
-    "h": "[수요일] 외국인 코스피 9,413억원 순매도(9거래일 연속) vs 기관 2,156억원 순매수·개인 1,980억원 순매도, 하락 562종목·상승 299종목",
+    "h": "[목요일] 외국인 코스피 약 4,820억원 순매도(10거래일 연속, 직전 9거래일 일평균 1조2,718억원보다 크게 둔화) vs 기관 약 8,370억원 순매수·개인 약 3,760억원 순매도",
     "l": [
      [
-      "민주신문",
-      "http://www.iminju.net/news/articleView.html?idxno=174212"
+      "공감신문",
+      "https://www.gokorea.kr/news/articleView.html?idxno=889640"
      ],
      [
-      "굿모닝경제",
-      "https://www.goodkyung.com/news/articleView.html?idxno=294560"
+      "한국면세뉴스",
+      "https://www.kdfnews.com/news/articleView.html?idxno=192435"
      ],
      [
-      "와이드경제",
-      "https://www.widedaily.com/news/articleView.html?idxno=306534"
+      "뉴데일리경제",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750311.html"
      ]
     ]
    },
    {
-    "h": "[수요일] 낙폭 컸던 삼성전자·SK하이닉스에 저가 매수, SK하이닉스 자사주 매입 잔여 물량 등 기타법인 매수 유입…\"추세적 반등 판단은 이르다, 마이크론 실적 확인 필요\"",
+    "h": "[목요일] 필라델피아반도체 +5.99% 영향에 삼성전자 +2.6%·SK하이닉스 +4% 등 반도체 대형주 강세, 보험·보안주도 상승 주도",
     "l": [
      [
-      "와이드경제",
-      "https://www.widedaily.com/news/articleView.html?idxno=306534"
+      "대한경제",
+      "https://www.dt.co.kr/article/12101220"
      ],
      [
-      "굿모닝경제",
-      "https://www.goodkyung.com/news/articleView.html?idxno=294560"
+      "한국경제",
+      "https://www.hankyung.com/article/202612176743i"
      ],
      [
-      "아주경제",
-      "https://www.ajunews.com/view/20261216161212853"
+      "블루밍비트",
+      "https://bloomingbit.io/feed/news/126793"
      ]
     ]
    },
    {
-    "h": "[수요일] 코스닥 외국인 3,132억원·기관 536억원 순매도, 개인 3,570억원 순매수…레인보우로보틱스 -8.05% 등 로봇주 약세",
+    "h": "[목요일] 삼성전자 미국 텍사스 반도체 투자 최대 1,330억달러로 확대(기존 370억달러 이상), 테일러에 750억달러 투입해 팹 3곳 추가·2나노 이하 로직",
     "l": [
      [
-      "굿모닝경제",
-      "https://www.goodkyung.com/news/articleView.html?idxno=294560"
+      "뉴스1",
+      "https://www.news1.kr/industry/general-industry/6390189"
      ],
      [
-      "투데이코리아",
-      "https://www.todaykorea.co.kr/news/articleView.html?idxno=410481"
+      "뉴데일리경제",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750115.html"
+     ],
+     [
+      "스타뉴스",
+      "https://www.starnewskorea.com/business-life/2026/12/17/2026121714004850814"
      ]
     ]
    },
    {
-    "h": "[수요일] 원/달러 5.6원 오른 1,350.0원 주간 마감(시가 1,339.9원), 달러 강세 흐름 지속",
+    "h": "[목요일] 코스닥 기관 891억원·외국인 약 330억원 순매수, 개인 약 1,320억원 순매도…안랩 등 보안주 20% 넘게 급등",
     "l": [
+     [
+      "파이낸셜뉴스",
+      "https://www.fnnews.com/news/202612171556334713"
+     ],
+     [
+      "한국경제",
+      "https://www.hankyung.com/article/202612176743i"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 원/달러 5.2원 내린 1,344.8원 주간 마감(사흘 만에 하락): 코스피 급등·수출업체 네고, 직전 이틀간 27.7원 급등 후 되돌림",
+    "l": [
+     [
+      "이투데이(네이트)",
+      "https://m.news.nate.com/view/20261217n26030"
+     ],
+     [
+      "데일리안",
+      "https://www.dailian.co.kr/news/view/1728746/%EC%9B%90%EB%8B%AC%EB%9F%AC-%ED%99%98%EC%9C%A8-52%EC%9B%90-%EB%82%B4%EB%A6%B0-13448%EC%9B%90-2026"
+     ],
      [
       "철강금속신문",
-      "https://www.snmnews.com/news/articleView.html?idxno=578834"
-     ],
-     [
-      "코리안투데이",
-      "https://www.thekorean.today/63468"
+      "https://www.snmnews.com/news/articleView.html?idxno=578884"
      ]
     ]
    }
   ],
   "gl": [
    {
-    "h": "[수요일] 뉴욕증시 반등: 다우 47,916.42(+0.43%, 5거래일 연속 하락 마감 종료), S&P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%)·필라델피아반도체 +5.99%, 나스닥은 연초 대비 플러스 복귀",
+    "h": "[목요일] 뉴욕증시 급등: 다우 48,973.79(+2.21%, 1,057포인트↑), S&P500 7,196.60(+3.19%, 올해 두 번째 큰 상승), 나스닥 24,420.18(+4.14%), S&P500 11개 업종 모두 상승",
     "l": [
      [
-      "AP(오데사 아메리칸)",
-      "https://www.oaoa.com/local-news/business/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+      "AP(Yahoo Finance)",
+      "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
      ],
      [
-      "Futunn",
-      "https://news.futunn.com/en/post/1007587589/dow-ends-five-day-losing-streak-tech-stocks-drive-wall"
+      "Reuters(Yahoo Finance)",
+      "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
      ],
      [
-      "Motley Fool",
-      "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      "CNBC",
+      "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
      ]
     ]
    },
    {
-    "h": "[수요일] 반도체주 급반등: 마이크론 +7.87%(애플과 85억달러 메모리 협력), 엔비디아 +3.41%(123.28달러), AMD +9.30%…중국 관영매체 \"미·중 반도체 분야 협력\" 보도 영향",
+    "h": "[목요일] 엔비디아 +11.75%(137.77달러), AMD도 11% 넘게 상승: 러트닉 상무장관 상원 청문회에서 수출 관리 논란을 해명하며 불안 완화, 필라델피아반도체 8%대 급등",
     "l": [
      [
-      "Motley Fool",
-      "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      "Reuters(Yahoo Finance)",
+      "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
      ],
      [
-      "The Company Chronicle",
-      "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+      "Swingfolio",
+      "https://swingfolio.com/daily/us/2026-12-17/afternoon"
      ],
      [
-      "SBS 뉴스(영문)",
-      "https://news.sbs.co.kr/english/article.do?news_id=N1008896897"
+      "Stock Market Watch",
+      "https://stockmarketwatch.com/digest/2026-12-17"
      ]
     ]
    },
    {
-    "h": "[수요일] 미 11월 소매판매 전월비 보합(예상 부합)·전년비 6.2%, 근원 소매판매 +0.7%(예상 0.4%), 산업생산 -0.1%, 12월 S&P 플래시 종합 PMI 51.3(3월 이후 최저)",
+    "h": "[목요일] 미 주간 신규실업수당 청구 18.1만건(57년 만의 최저), 유가 급등에 국채금리 큰 폭 상승…VIX 20.38(-14.3%)",
     "l": [
      [
-      "로이터(WHBL)",
-      "https://whbl.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
+      "Stock Market Watch",
+      "https://stockmarketwatch.com/digest/2026-12-17"
      ],
      [
-      "Bloomberg",
-      "https://www.bloomberg.com/news/articles/2026-12-16/us-retail-sales-flat-as-gas-price-drop-masks-broad-resilience"
-     ],
-     [
-      "Star-Advertiser",
-      "https://www.staradvertiser.com/2026/12/16/breaking-news/dollar-tops-162-yen-hits-21-month-high-on-fed-rate-outlook/"
+      "Reuters(Yahoo Finance)",
+      "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
      ]
     ]
    },
    {
-    "h": "[수요일] 보우먼 연준 부의장(감독 담당) \"AI 데이터센터 순환 금융이 주가 대폭 조정·민간 조달비용 급등·신용 경색을 부를 수 있다\", 다만 대형은행은 자본 양호해 파급은 제한적",
+    "h": "[목요일] ECB 예금금리 2.50→2.75% 올 들어 세 번째 인상, 영란은행은 5대4 표결로 4% 깜짝 동결(시장은 인상 확률 80% 반영)",
     "l": [
      [
-      "Newsmax",
-      "https://www.newsmax.com/us/fed-bowman-warns/2026/12/16/id/1279764/"
+      "Quartz",
+      "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
      ],
      [
-      "로이터(AOL)",
-      "https://www.aol.com/articles/feds-bowman-says-closely-watching-140331000.html"
+      "Morningstar",
+      "https://global.morningstar.com/en-gb/economy/bank-england-delivers-surprise-interest-rate-hold"
      ],
      [
-      "Axios",
-      "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+      "Yahoo Finance(WSJ)",
+      "https://finance.yahoo.com/economy/policy/articles/why-europe-central-banks-cooling-131500208.html"
      ]
     ]
    },
    {
-    "h": "[수요일] 미 국채금리 상승(2년 4.71%·10년 4.90%·30년 5.30%), 달러인덱스 +0.8% 106.6 안팎으로 21개월 고점·달러/엔 162엔 돌파, WTI +3.6% 78달러대, 금 -1.6%",
+    "h": "[목요일] 마이크론 실적 발표 앞두고 급등했으나 발표 후 시간외 약세",
     "l": [
      [
-      "The Company Chronicle",
-      "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+      "AP(Yahoo Finance)",
+      "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
      ],
      [
-      "Star-Advertiser",
-      "https://www.staradvertiser.com/2026/12/16/breaking-news/dollar-tops-162-yen-hits-21-month-high-on-fed-rate-outlook/"
+      "Swingfolio",
+      "https://swingfolio.com/daily/us/2026-12-17/afternoon"
      ]
     ]
    },
    {
-    "h": "[목요일] 러트닉 상무장관 상원 은행위 청문회(엔비디아 대중 수출 관리 쟁점), ECB 3번째 인상 전망·영란은행 결정, BOJ(18일), 마이크론 실적 발표",
+    "h": "[금요일] 일본은행(BOJ) 금융정책회의(18일), 마이크론 시간외 반응과 국내 반도체주 영향, 외국인 순매도 11거래일째 여부",
     "l": [
      [
-      "로이터(Devdiscourse)",
+      "Euronext(Reuters)",
+      "https://live.euronext.com/en/financial-news/major-central-banks-keep-hiking-rates-next-year-could-see-some-cuts"
+     ],
+     [
+      "Devdiscourse(Reuters)",
       "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
-     ],
-     [
-      "Finimize",
-      "https://finimize.com/content/central-banks-set-the-tone-as-nvidia-faces-fresh-questions"
-     ],
-     [
-      "political.org",
-      "https://political.org/2026/12/13/ecb-bank-of-england-and-bank-of-japan-set-to-decide-on-rate-hikes-this-week-as-nvidia-slump-and-lutnick-hearing-test-markets/"
      ]
     ]
    }
   ]
  },
  "summary": [
-  "코스피는 5,039.69(+0.59%)로 반등 마감했고, 코스닥은 732.52(-1.08%)로 하락했습니다. 코스피는 전날 미국 증시 약세와 추가 긴축 우려에 4,883.31(-2.53%)로 출발해 장중 4,862.12까지 밀렸지만, 오전 중 5,000선을 회복했고 오후 한때 5,079.62까지 올랐습니다. 외국인은 9,413억원을 순매도해 9거래일 연속 매도 우위였고, 기관은 2,156억원 순매수, 개인은 1,980억원 순매도였습니다. 낙폭이 컸던 삼성전자와 SK하이닉스에 저가 매수가 들어왔고 SK하이닉스 자사주 매입 잔여 물량 등 기타법인 매수도 지수를 받쳤지만, 하락 종목(562개)이 상승 종목(299개)의 두 배에 가까워 증시 내부는 약했습니다. 증권가에서는 뚜렷한 여건 개선보다는 낙폭 과대에 따른 되돌림이라며 마이크론 실적에서 반등의 지속 여부를 확인해야 한다고 봤습니다. 코스닥은 외국인(3,132억원)과 기관(536억원)이 팔고 개인(3,570억원)이 사는 가운데 레인보우로보틱스 등 로봇주가 약세였습니다. 중국은 상해종합 3,622.14(-0.15%), 선전성분 10,806.19(+0.32%)로 혼조 마감했습니다.",
-  "미국 증시는 반도체주 급반등으로 상승했습니다. 다우 47,916.42(+0.43%), S&P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%)로 마감했고, 다우는 5거래일 연속 하락을 마감했으며 나스닥은 연초 대비 플러스로 돌아섰습니다(다우는 연초 대비 -0.3%). 필라델피아반도체지수는 5.99% 급등했는데, 마이크론(+7.87%)은 애플과 85억달러 규모 메모리 협력을 발표했고, 엔비디아는 3.41%, AMD는 9.30% 올랐으며 중국 관영 신화통신이 미·중 반도체 분야 협력을 보도한 영향도 있었습니다. 11월 소매판매는 전월비 보합으로 예상과 같았고(휘발유 하락 영향) 근원 소매판매는 +0.7%로 예상(0.4%)을 웃돌았습니다. 산업생산은 -0.1%였고, 12월 S&P 플래시 종합 PMI는 51.3으로 3월 이후 최저였습니다. 보우먼 연준 부의장(감독 담당)은 AI 데이터센터 금융 구조가 주가 급락과 신용 경색을 일으킬 수 있다고 경고했으나, 대형은행은 자본이 양호해 파급은 제한적일 것이라고 말했습니다.",
-  "달러인덱스는 0.8% 올라 106.6 안팎으로 21개월 고점을 새로 썼고 달러/엔은 162엔을 넘었습니다. 미 국채금리는 2년 4.71%, 10년 4.90%, 30년 5.30%로 올랐고, 국제유가는 WTI가 3.6% 오른 78달러대, 금은 1.6% 안팎 내렸습니다. 원/달러는 5.6원 오른 1,350.0원에 주간 거래를 마쳤습니다(시가 1,339.9원). [목요일] 오늘은 러트닉 상무장관의 상원 청문회(엔비디아 대중 수출 관리 쟁점)와 ECB·영란은행 금리 결정이 있고, 미국시간 마이크론 실적 발표(한국시간 18일 새벽)와 18일 BOJ 회의가 이어집니다. 국내에서는 SK하이닉스 자사주 매입 종료 이후 수급 변화와 외국인 순매도 지속 여부가 관건입니다."
+  "코스피는 5,153.66(+2.26%)로 3거래일 만에 5,100선을 회복했고, 코스닥은 743.46(+1.49%)로 상승 마감했습니다. 코스피는 전날 미국 반도체주 급등을 반영해 5,192.30(+3.03%)에 출발한 뒤 1~2%대 상승을 이어갔습니다. 외국인은 약 4,820억원을 순매도해 10거래일 연속 매도 우위였지만, 직전 9거래일 일평균 순매도(1조2,718억원)에 비하면 강도가 크게 약해졌고 기관이 약 8,370억원을 순매수해 지수를 끌어올렸습니다(개인 약 3,760억원 순매도). 삼성전자(+2.6%)와 SK하이닉스(+4%) 등 반도체 대형주와 보험주가 강했고, 삼성전자는 미국 텍사스 반도체 투자를 최대 1,330억달러로 늘리고 테일러에 팹 3곳을 추가하겠다고 밝혔습니다. 코스닥은 기관(891억원)과 외국인(약 330억원)이 사고 개인이 약 1,320억원 팔았으며, 안랩 등 보안주가 20% 넘게 급등했습니다. 중국은 상해종합 3,616.04(-0.17%), 선전성분 10,813.23(+0.07%)로 혼조였습니다.",
+  "미국 증시는 AI·반도체주가 이끌며 급등했습니다. 다우 48,973.79(+2.21%), S&P500 7,196.60(+3.19%, 올해 두 번째로 큰 상승폭), 나스닥 24,420.18(+4.14%)로 마감했고 S&P500 11개 업종이 모두 올랐습니다. 엔비디아는 11.75% 올라 137.77달러가 됐는데, 러트닉 상무장관이 상원 청문회에서 대중 수출 관리 논란에 대해 해명하며 불안이 누그러진 데다 트럼프 대통령이 덜 진보한 AI 칩의 대중국 판매를 환영한다고 밝힌 영향입니다. AMD도 11% 넘게 올랐고 필라델피아반도체지수는 8%대 급등했습니다. 주간 신규실업수당 청구는 18.1만건으로 57년 만의 최저였고, 유가 급등과 맞물려 국채금리가 크게 올랐습니다. 마이크론은 실적 발표를 앞두고 올랐으나 발표 후 시간외에서는 약세를 보였습니다. 유럽에서는 ECB가 예금금리를 2.75%로 올려 올해 세 번째 인상을 단행했고, 영란은행은 5대4 표결로 4% 깜짝 동결했습니다.",
+  "미 국채금리는 2년 4.81%, 10년 4.99%, 30년 5.37%로 올라 10년물이 5%에 근접했고, 달러인덱스는 106.1 안팎(-0.5%)으로 전날 21개월 고점에서 내려왔습니다. WTI는 호르무즈 해협 선박 공격 우려 속에 3.6% 올라 81달러대로 80달러를 다시 넘었고, 금은 2% 안팎 올랐습니다. 원/달러는 코스피 급등과 수출업체 네고 물량에 5.2원 내린 1,344.8원에 주간 거래를 마쳤습니다. [금요일] 오늘은 일본 11월 소비자물가(08:30)와 BOJ 금융정책회의(정오)가 있고, 간밤 마이크론 시간외 약세가 삼성전자·SK하이닉스 등 국내 반도체주에 미칠 영향과 외국인 순매도(11거래일째 여부) 지속이 관건입니다."
  ]
 }
