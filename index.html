@@ -7,15 +7,14 @@
 <title>데일리 마켓 리포트</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 <style>
-:root{--navy:#0b2a5b;--sky:#6d98c6;--sky2:#8cc8ff;--yel:#ffd21f;--card:#f6f1e3;--fg:#12223f;--mut:#6a7385;--bd:#e3dac2;--hd:#ebe3cd;--up:#e5433a;--upbg:#fbe3df;--dn:#1f62c9;--dnbg:#dde8f9;--m:#7c6bd6;--x:#f0902f;--h:#5a5f6b;--i:#cfc6ad}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--navy:#0a1d3f;--sky:#16243b;--card:#1e2b42;--fg:#eaf0fa;--mut:#9fb0c8;--bd:#2f4060;--hd:#2a3a58;--up:#ff7a6e;--upbg:#3a2523;--dn:#7fb0ff;--dnbg:#1f2e46;--h:#6b7280;--i:#3b4d70;color-scheme:dark}}
+:root{--navy:#0b2a5b;--hero:#0b2a5b;--bg:#6d98c6;--ink:#ffffff;--sky:#6d98c6;--sky2:#8cc8ff;--yel:#ffd21f;--cream:#f6f1e3;--card:#f6f1e3;--fg:#12223f;--mut:#6a7385;--bd:#e3dac2;--hd:#ebe3cd;--up:#e5433a;--upbg:#fbe3df;--dn:#1f62c9;--dnbg:#dde8f9;--m:#7c6bd6;--x:#f0902f;--h:#5a5f6b;--i:#cfc6ad}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--navy:#0a1d3f;--hero:#0a1d3f;--bg:#16243b;--ink:#eaf0fa;--sky:#16243b;--card:#1e2b42;--fg:#eaf0fa;--mut:#9fb0c8;--bd:#2f4060;--hd:#2a3a58;--up:#ff7a6e;--upbg:#3a2523;--dn:#7fb0ff;--dnbg:#1f2e46;--h:#6b7280;--i:#3b4d70;color-scheme:dark}}
 *{box-sizing:border-box}
 button{font-family:inherit}
-body{margin:0;background:var(--sky);color:var(--fg);word-break:keep-all;overflow-wrap:break-word;font:500 16px/1.55 "Noto Sans KR",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);word-break:keep-all;overflow-wrap:break-word;font:500 16px/1.55 "Noto Sans KR",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 .mbtn{position:fixed;top:12px;right:14px;z-index:60;border:0;border-radius:999px;background:var(--yel);color:var(--navy);font-weight:900;font-size:14px;padding:9px 16px;box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:pointer}
 .app{display:flex;gap:18px;margin:18px;align-items:stretch;min-width:1500px}
 aside{width:236px;flex:none;background:var(--navy);color:#fff;border-radius:28px;padding:30px 18px;display:flex;flex-direction:column;position:relative;overflow:hidden}
-aside::before{content:"";position:absolute;right:-26px;top:-30px;width:18px;height:170px;background:var(--yel);transform:rotate(35deg)}
 aside>*{position:relative}
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;margin:0 6px 34px}
 .logo i{width:36px;height:36px;border-radius:12px;background:var(--yel);color:var(--navy);display:grid;place-items:center;font-style:normal;font-size:18px}
@@ -25,17 +24,16 @@ aside button.on{color:#fff}aside button.on .ic{background:var(--yel);color:var(-
 .foot{margin-top:auto;padding:0 6px;font-size:13px;color:#9db0d2;line-height:1.6}
 .foot b{display:block;color:#fff;font-size:15px;font-weight:900}
 main{flex:1;min-width:0}
-.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;border-radius:28px;padding:32px 40px;min-height:180px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.hero::before{content:"";position:absolute;right:230px;top:-40px;width:22px;height:300px;background:var(--yel);transform:rotate(35deg)}
-.hero>*{position:relative}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:#fff;border-radius:28px;padding:34px 44px;min-height:200px;display:flex;align-items:center}
+.hero .ht{position:relative;z-index:1}
+.heroart{position:absolute;right:0;bottom:0;width:480px;height:100%;pointer-events:none}
 .lab{color:var(--yel);font-weight:900;letter-spacing:.14em;font-size:14px}
 h1{font-size:clamp(30px,4.2vw,48px);line-height:1.25;font-weight:900;margin:8px 0 10px;letter-spacing:-.02em}
 h1 em{font-style:normal;color:var(--sky2)}
-.sub{font-size:17px;font-weight:700;color:#d6e2f5}
-.ring{width:150px;height:150px;flex:none;margin-top:22px}
+.sub{display:inline-block;font-size:15px;font-weight:700;color:#d6e2f5;background:#1b3d78;border-radius:999px;padding:7px 18px}
 section{display:none}section.on{display:block}
-h2{color:#fff;font-size:21px;font-weight:900;margin:30px 0 14px}
-h2::before{content:"";display:inline-block;width:12px;height:12px;background:var(--yel);border-radius:3px;margin-right:9px}
+h2{color:var(--ink);font-size:21px;font-weight:900;margin:30px 0 14px;display:flex;align-items:center}
+h2::before{content:"";flex:none;width:30px;height:10px;background:var(--yel);border-radius:10px;margin-right:12px;transform:rotate(-30deg)}
 .c{background:var(--card);border-radius:24px;padding:22px;box-shadow:0 8px 20px rgba(11,42,91,.18)}
 .g4,.gt{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .two{display:grid;grid-template-columns:minmax(0,700px) 1fr;gap:20px;align-items:stretch}.evc{position:relative;min-height:320px}.evw{position:absolute;inset:22px;display:flex;flex-direction:column}.evw h3{flex:none}
@@ -75,15 +73,15 @@ summary{cursor:pointer;font-weight:700;font-size:16.5px;line-height:1.5}
 details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-break:break-all;font-weight:700}
 .tabs{display:flex;align-items:flex-end;gap:5px;margin:26px 0 0 22px}.tabs button{border:0;border-radius:14px 14px 0 0;padding:0 28px;height:38px;font:inherit;font-size:15px;font-weight:800;background:#d9cfb4;color:#6a7385;cursor:pointer}.tabs button.on{height:50px;font-size:18px;background:var(--card);color:var(--navy);box-shadow:inset 0 5px 0 var(--yel)}.fc{padding-top:22px}.fc h3{font-size:20px;font-weight:900;margin:0 0 16px;color:var(--navy)}
 .sum p{margin:0 0 12px;font-size:16.5px;line-height:1.9}
-.note{font-size:13px;color:#fff;opacity:.9;margin-top:12px}
+.note{font-size:13px;color:var(--ink);opacity:.8;margin-top:12px}
 /* 모바일 모드 */
 .mob .app{flex-direction:column;margin:12px;gap:12px;min-width:0}
 .mob aside{width:auto;flex-direction:row;align-items:center;gap:6px;padding:12px 14px;overflow-x:auto;border-radius:22px}
-.mob aside::before{display:none}.mob .logo{margin:0 10px 0 0;white-space:nowrap;font-size:16px}
+.mob .logo{margin:0 10px 0 0;white-space:nowrap;font-size:16px}
 .mob aside button{width:auto;margin:0;white-space:nowrap;padding:6px 10px 6px 6px;font-size:14px}
 .mob aside button .ic{width:34px;height:34px}.mob .foot{display:none}
-.mob .hero{padding:56px 20px 22px;min-height:0;border-radius:22px}.mob .hero::before{right:0;top:0;width:10px;height:100%;transform:none}
-.mob h1{font-size:28px}.mob .sub{font-size:14px}.mob .ring{display:none}
+.mob .hero{padding:56px 20px 84px;min-height:0;border-radius:22px;align-items:flex-start}.mob .heroart{width:240px;height:110px}
+.mob h1{font-size:28px}.mob .sub{font-size:13px;padding:6px 14px}
 .mob .g4,.mob .gt{grid-template-columns:1fr 1fr;gap:12px}
 .mob .two,.mob .eq,.mob .pills{grid-template-columns:1fr;gap:12px}.mob .evc{height:420px}.mob .evw{inset:16px}
 .mob .c{padding:14px;border-radius:20px}
@@ -111,8 +109,8 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 </aside>
 <main>
 <div class="hero">
-<div><div class="lab">DAILY MARKET REPORT</div><h1>데일리 <em>마켓</em> 리포트</h1><div class="sub" id="sd">한국 · 미국 시황</div></div>
-<svg class="ring" viewBox="0 0 160 160"><circle cx="80" cy="80" r="62" fill="none" stroke="#8cc8ff" stroke-width="14"/><circle cx="80" cy="80" r="62" fill="none" stroke="#ffd21f" stroke-width="14" stroke-dasharray="105 285" transform="rotate(-70 80 80)"/><text x="80" y="76" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">전일 종가</text><text x="80" y="99" text-anchor="middle" fill="#fff" font-size="21" font-weight="900" id="rd">--.--</text></svg>
+<div class="ht"><div class="lab">DAILY MARKET REPORT</div><h1>데일리 <em>마켓</em> 리포트</h1><div class="sub" id="sd">한국 · 미국 시황</div></div>
+<svg class="heroart" viewBox="0 0 480 220" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><circle cx="380" cy="175" r="108" fill="none" stroke="#f6f1e3" stroke-width="28"/><circle cx="380" cy="175" r="108" fill="none" stroke="#ffd21f" stroke-width="28" stroke-linecap="round" stroke-dasharray="190 489" transform="rotate(195 380 175)"/><circle cx="380" cy="175" r="60" fill="none" stroke="#6d98c6" stroke-width="20" stroke-linecap="round" stroke-dasharray="120 257" transform="rotate(285 380 175)"/></svg>
 </div>
 <section id="a" class="on">
 <h2>주요 지수</h2><div class="g4" id="sp"></div>
@@ -166,7 +164,7 @@ $('cl').innerHTML=h;$('mt').textContent=Y+'년 '+(M+1)+'월';$('evt').textConten
 const l=D.events.filter(x=>x[0].startsWith(k));
 let pd='';$('el').innerHTML=l.length?l.map(x=>{const s=x[0]!=pd;pd=x[0];return '<div class="ev'+(s?' f':'')+'"><i>'+(s?x[0].slice(5).replace('-','/'):'')+'</i><span class="d" style="background:var(--'+x[1]+')"></span>'+x[2]+'</div>'}).join(''):'<div class="ev nu">등록된 일정이 없습니다.</div>'}
 function render(){
-const ds=D.asOf.replace(/-/g,'.');$('fd').textContent=ds;$('sd').textContent=ds+' · 전일 종가 기준 · 한국 · 미국 시황';$('rd').textContent=ds.slice(5);
+const ds=D.asOf.replace(/-/g,'.');$('fd').textContent=ds;$('sd').textContent=ds+' · 전일 종가 기준 · 한국 · 미국 시황';
 $('sp').innerHTML=D.charts.map(s=>{const u=s.c[0]=='+',k=u?'up':'dn';return '<div class="c"><div class="row"><div><div class="v">'+s.v+'</div><div class="n">'+s.n+'</div></div><div class="tile '+k+'">'+(u?'▲':'▼')+'</div></div><div class="pct '+k+'">'+s.c+'</div><div class="ch '+k+'" data-i="'+D.charts.indexOf(s)+'"></div><div class="cap">'+s.l+'</div></div>'}).join('');
 drawAll();
 $('gr').innerHTML=D.groups.map(g=>'<div class="c"><h3>'+g.t+'</h3><div class="th"><span>항목</span><span>종가</span><span>전일비</span></div>'+g.r.map(r=>{const k=r[2]==1?'up':r[2]==-1?'dn':'nu';return '<div class="tr"><span>'+r[0]+'</span><b>'+r[1]+'</b><em class="'+k+'">'+(r[2]?(r[2]==1?'▲ ':'▼ ')+r[3]:'')+'</em></div>'}).join('')+'</div>').join('');
