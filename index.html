@@ -10,6 +10,9 @@
 :root{--navy:#0b2a5b;--hero:#0b2a5b;--bg:#6d98c6;--ink:#ffffff;--sky:#6d98c6;--sky2:#8cc8ff;--yel:#ffd21f;--cream:#f6f1e3;--card:#f6f1e3;--fg:#12223f;--mut:#6a7385;--bd:#e3dac2;--hd:#ebe3cd;--up:#e5433a;--upbg:#fbe3df;--dn:#1f62c9;--dnbg:#dde8f9;--m:#7c6bd6;--x:#f0902f;--h:#5a5f6b;--i:#cfc6ad}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--navy:#0a1d3f;--hero:#0a1d3f;--bg:#16243b;--ink:#eaf0fa;--sky:#16243b;--card:#1e2b42;--fg:#eaf0fa;--mut:#9fb0c8;--bd:#2f4060;--hd:#2a3a58;--up:#ff7a6e;--upbg:#3a2523;--dn:#7fb0ff;--dnbg:#1f2e46;--h:#6b7280;--i:#3b4d70;color-scheme:dark}}
 *{box-sizing:border-box}
+.bgart{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.14}
+.bgart svg{position:absolute;width:900px;height:900px}
+.app{position:relative;z-index:1}
 button{font-family:inherit}
 body{margin:0;background:var(--bg);color:var(--fg);word-break:keep-all;overflow-wrap:break-word;font:500 16px/1.55 "Noto Sans KR",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 .mbtn{position:fixed;top:12px;right:14px;z-index:60;border:0;border-radius:999px;background:var(--yel);color:var(--navy);font-weight:900;font-size:14px;padding:9px 16px;box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:pointer}
@@ -99,6 +102,7 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 </style>
 </head>
 <body>
+<div class="bgart" aria-hidden="true"><svg style="right:-380px;bottom:-420px;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 68%);mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 68%)" viewBox="0 0 900 900"><circle cx="450" cy="450" r="330" fill="none" stroke="#f6f1e3" stroke-width="70"/><circle cx="450" cy="450" r="170" fill="none" stroke="#f6f1e3" stroke-width="40"/></svg><svg style="left:-420px;top:38%;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 68%);mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 68%)" viewBox="0 0 900 900"><circle cx="450" cy="450" r="300" fill="none" stroke="#f6f1e3" stroke-width="60"/></svg></div>
 <button class="mbtn" id="mb">Mobile 모드</button>
 <div class="app">
 <aside>
@@ -110,7 +114,7 @@ details a{display:block;margin:6px 0 0 4px;font-size:15px;color:var(--dn);word-b
 <main>
 <div class="hero">
 <div class="ht"><div class="lab">DAILY MARKET REPORT</div><h1>데일리 <em>마켓</em> 리포트</h1><div class="sub" id="sd">한국 · 미국 시황</div></div>
-<svg class="heroart" viewBox="0 0 480 220" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><circle cx="380" cy="175" r="108" fill="none" stroke="#f6f1e3" stroke-width="28"/><circle cx="380" cy="175" r="108" fill="none" stroke="#ffd21f" stroke-width="28" stroke-linecap="round" stroke-dasharray="190 489" transform="rotate(195 380 175)"/><circle cx="380" cy="175" r="60" fill="none" stroke="#6d98c6" stroke-width="20" stroke-linecap="round" stroke-dasharray="120 257" transform="rotate(285 380 175)"/></svg>
+<svg class="heroart" viewBox="0 0 480 220" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><g stroke-linecap="round" fill="none"><line x1="250" y1="205" x2="540" y2="2" stroke="#ffd21f" stroke-width="24"/><line x1="345" y1="215" x2="600" y2="36" stroke="#f6f1e3" stroke-width="24"/><line x1="165" y1="150" x2="262" y2="82" stroke="#6d98c6" stroke-width="18"/></g></svg>
 </div>
 <section id="a" class="on">
 <h2>주요 지수</h2><div class="g4" id="sp"></div>
