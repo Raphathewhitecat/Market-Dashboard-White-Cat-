@@ -1,180 +1,146 @@
 {
- "title": "2026.12.23 Daily 시황",
+ "title": "2026.12.24 Daily 시황",
  "news": {
   "kr": [
    {
-    "h": "[수요일] 코스피 5,223.44(+0.97%) 반등 마감: 5,200.64(+0.53%) 출발해 장중 5,300선을 넘었다가 오후 상승폭 축소, 코스닥 740.53(-0.50%)",
+    "h": "[목요일] 코스피 5,246.43(+0.44%) 2거래일 연속 상승: 5,293.32(+1.34%) 출발해 5,300선 턱밑까지 올랐다가 상승폭 축소, 코스닥 737.23(-0.45%) 3거래일 연속 하락",
     "l": [
+     [
+      "시사저널e",
+      "https://www.sisajournal-e.com/news/articleView.html?idxno=426024"
+     ],
+     [
+      "서울경제",
+      "https://m.sedaily.com/article/20130827"
+     ],
+     [
+      "네이트뉴스",
+      "https://m.news.nate.com/view/20261224n22978"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 기관 약 1조5,440억원 순매수가 지수 방어, 외국인 약 4,070억원 순매도(전일 14거래일 만의 순매수에서 하루 만에 매도 전환)·개인 약 1조1,820억원 순매도",
+    "l": [
+     [
+      "시사저널e",
+      "https://www.sisajournal-e.com/news/articleView.html?idxno=426024"
+     ],
+     [
+      "스마트비즈",
+      "https://www.smartbizn.com/news/articleView.html?idxno=163528"
+     ],
+     [
+      "베타뉴스",
+      "https://www.betanews.net/article/view/beta202612240146"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 현대차 +3.16%(32만6,500원): CES 2027 앞두고 로봇·로보택시 기대, 삼성전자 +1.60%·SK하이닉스 +0.08%, 2차전지(LG에너지솔루션 -3.15%)는 약세",
+    "l": [
+     [
+      "민주신문",
+      "http://www.iminju.net/news/articleView.html?idxno=174679"
+     ],
+     [
+      "뉴시스(네이트)",
+      "https://news.nate.com/view/20261224n22751"
+     ],
+     [
+      "베타뉴스",
+      "https://www.betanews.net/article/view/beta202612240146"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 미·중 무역휴전 6개월 연장으로 투자심리 개선, 다만 외국인 수급 부진에 상승 탄력 제한",
+    "l": [
+     [
+      "뉴시안",
+      "https://www.newsian.co.kr/news/articleView.html?idxno=103853"
+     ],
+     [
+      "핀포인트뉴스",
+      "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517797"
+     ],
+     [
+      "네이트뉴스",
+      "https://m.news.nate.com/view/20261224n22978"
+     ]
+    ]
+   },
+   {
+    "h": "[목요일] 원/달러 3.5원 내린 1,335.4원 주간 마감: 위험선호 회복·연말 수출업체 달러 매도, 달러인덱스 106.25로 하락",
+    "l": [
+     [
+      "뉴시스(네이트)",
+      "https://m.news.nate.com/view/20261224n22735"
+     ],
+     [
+      "파이낸셜뉴스",
+      "https://www.fnnews.com/news/202612241552219593"
+     ],
      [
       "헤럴드경제",
-      "https://biz.heraldcorp.com/article/10978809"
-     ],
-     [
-      "한국경제",
-      "https://hankyung.com/article/2026122387861"
-     ],
-     [
-      "폴리뉴스",
-      "https://www.polinews.co.kr/news/articleView.html?idxno=751531"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 정부 미래대응기금 여유자금 운용 개시(올해 초과세수 39조4천억원 전입 예정)에 기관 약 1조원 순매수(투신·사모 주도)",
-    "l": [
-     [
-      "한국경제",
-      "https://hankyung.com/article/2026122387861"
-     ],
-     [
-      "헤럴드경제",
-      "https://biz.heraldcorp.com/article/10978809"
-     ],
-     [
-      "폴리뉴스",
-      "https://www.polinews.co.kr/news/articleView.html?idxno=751531"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 외국인 약 2,160억원 순매수로 14거래일 만에 매수 전환(13거래일 연속·13조원 넘는 순매도 마감), 개인 약 1조2,400억원 순매도",
-    "l": [
-     [
-      "아주경제",
-      "https://ajunews.com/view/20261223154832999"
-     ],
-     [
-      "네이트(뉴스핌)",
-      "https://news.nate.com/view/20261223n25348"
-     ],
-     [
-      "한국경제",
-      "https://hankyung.com/article/2026122387861"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 삼성전자 +1.06%·SK하이닉스 -0.42%: 전일 급락 후 반발 매수로 장 초반 올랐으나 반도체 대형주는 장중 상승폭 반납, 원전·방산·희토류주 강세",
-    "l": [
-     [
-      "한국면세뉴스",
-      "https://www.kdfnews.com/news/articleView.html?idxno=192706"
-     ],
-     [
-      "헤럴드경제",
-      "https://biz.heraldcorp.com/article/10978809"
-     ],
-     [
-      "네이트(뉴스핌)",
-      "https://news.nate.com/view/20261223n25348"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 코스닥은 외국인 약 880~1,100억원(집계 시점별 상이)·기관 약 500억원 순매도에 하락, 개인 약 1,300억원 순매수",
-    "l": [
-     [
-      "포인트데일리",
-      "https://www.pointdaily.co.kr/news/articleView.html?idxno=331170"
-     ],
-     [
-      "네이트(뉴스핌)",
-      "https://news.nate.com/view/20261223n25348"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 원/달러 0.4원 내린 1,338.9원 주간 마감: 장중 1,340.3원까지 올랐다 1,334.7원까지 하락, 증시 반등·외국인 매도 완화",
-    "l": [
-     [
-      "서울파이낸스",
-      "https://seoulfn.com/news/articleView.html?idxno=646655"
-     ],
-     [
-      "자본시장뉴스",
-      "https://www.jabon.co.kr/news/articleView.html?idxno=10407"
-     ],
-     [
-      "직썰",
-      "https://www.ziksir.com/news/articleView.html?idxno=158234"
+      "https://biz.heraldcorp.com/article/10980213"
      ]
     ]
    }
   ],
   "gl": [
    {
-    "h": "[수요일] 뉴욕증시 상승 마감: 다우 50,106.46(+0.65%·5만선 회복), S&P500 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%), 유가 하락에 항공주 강세",
+    "h": "[목요일] 뉴욕증시 상승 마감(성탄절 앞두고 오후 1시 조기 폐장): 다우 50,539.15(+0.86%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%), 3대 지수 2주 연속 주간 상승",
     "l": [
      [
-      "AP(WTOP)",
-      "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/"
-     ],
-     [
-      "ABC뉴스(AP)",
-      "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+      "AP(더 텔레그래프)",
+      "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-thursday-22596909.php"
      ],
      [
       "Yahoo Finance",
-      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html"
+     ],
+     [
+      "Yahoo Finance(라이브)",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
      ]
     ]
    },
    {
-    "h": "[수요일] 미중 무역휴전 6개월 연장 합의(2027년 7월 10일까지): 베선트 재무장관·그리어 대표 공동성명, 대중국 AI칩 수출통제 법안은 트럼프 서명 여부 미정",
+    "h": "[목요일] 트럼프 \"대중국 AI칩 수출통제법 서명, 거부권 쓰지 않겠다\" 방침 밝혀: 중국은 \"단호한 대응\" 경고",
     "l": [
      [
-      "CNBC",
-      "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+      "ABC뉴스",
+      "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
      ],
      [
       "Axios",
-      "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+      "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
      ],
      [
-      "NBC뉴스",
-      "https://nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+      "US News(로이터)",
+      "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
      ]
     ]
    },
    {
-    "h": "[수요일] 미 11월 PCE 물가 전년비 3.8%(예상 3.7%)·근원 3.4%로 3년 만의 최고, 3분기 GDP 확정치 4.3% 유지: 연준 추가 인상 부담",
+    "h": "[목요일] 엔비디아 +4.4%·필라델피아반도체지수 +1.8% 반등: 전일 급락 후 반발 매수, 국채금리는 보합권·국제유가는 하락",
     "l": [
      [
-      "CNBC",
-      "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      "파이낸셜뉴스",
+      "https://www.fnnews.com/news/202612251502439136"
      ],
      [
-      "Yahoo Finance",
-      "https://finance.yahoo.com/video/core-pce-inflation-rises-34-in-november-biggest-increase-since-2023-141743696.html"
-     ],
-     [
-      "Finwire(BabyPips)",
-      "https://finwire.io/news/forex-news/us-core-pce-nov-2026-rose-to-34-yy-q3-gdp-holds-at-43"
-     ]
-    ]
-   },
-   {
-    "h": "[수요일] 앤트로픽 10%가량 반등: 이틀간 급락 후 씨티 매수의견·목표가 185달러 재확인, 신규 모델 기대",
-    "l": [
-     [
-      "The Motley Fool",
-      "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/"
-     ],
-     [
-      "Invezz",
-      "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/"
-     ],
-     [
-      "BigGo Finance",
-      "https://finance.biggo.com/news/def9e72d-526e-4da9-b343-307be2539298"
+      "AP(더 텔레그래프)",
+      "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-thursday-22596909.php"
      ]
     ]
    }
   ]
  },
  "summary": [
-  "코스피는 5,223.44(+0.97%)로 반등했고 코스닥은 740.53(-0.50%)로 내렸습니다. 코스피는 5,200.64에 출발해 장중 5,300선을 넘었지만 오후 들어 반도체 대형주가 상승분을 반납하며 상승폭이 줄었습니다. 정부가 미래대응기금 여유자금 운용을 시작하면서 기관이 약 1조원(투신·사모 주도)을 순매수했고, 외국인은 약 2,160억원을 순매수해 13거래일 연속 순매도(13조원 넘게 매도)를 끊고 14거래일 만에 매수로 돌아섰습니다(개인 약 1조2,400억원 순매도). 다만 증권가에서는 매수 강도가 약해 추세 전환으로 보기는 이르다는 평가입니다. 삼성전자는 +1.06%, SK하이닉스는 -0.42%로 전일 급락 뒤 엇갈렸고, 원전·방산·희토류 관련주가 강세였습니다. 코스닥은 외국인과 기관의 동반 순매도에 하락했습니다. 중국 상해종합은 3,578.63(-0.68%)으로 하락했습니다.",
-  "미국 증시는 상승 마감했습니다. 다우 50,106.46(+0.65%)은 5만선을 회복했고, S&P500은 7,378.44(+0.82%), 나스닥은 25,028.96(+1.14%)로 마쳤습니다. 미국과 중국이 무역휴전을 내년 7월 10일까지 6개월 연장하기로 합의했고, 대중국 AI칩 수출통제 법안에 대한 트럼프 대통령의 서명 여부는 아직 정해지지 않았습니다. 11월 PCE 물가는 전년비 3.8%(예상 3.7%), 근원은 3.4%로 3년 만의 최고였고 3분기 GDP 확정치는 4.3%였습니다. 물가 부담으로 연준의 추가 인상 우려가 이어지는 가운데 국제유가는 3%대 하락했고 미 10년물 금리는 5.02% 안팎에서 보합권이었습니다. 개별로는 앤트로픽이 이틀간 급락 후 10%가량 반등했습니다.",
-  "원/달러는 증시 반등과 외국인 매도 완화로 0.4원 내린 1,338.9원에 주간 거래를 마쳤고, 달러인덱스는 106.3 안팎입니다. [목요일] 오늘은 미 증시 반등이 국내 증시에 이어질지, 외국인 순매수가 지속될지가 관건이며 트럼프 대통령의 수출통제 법안 결정도 주목됩니다. 24일 한국 제논 신규 상장(공모가 8,000원), 일본 10월 경기동향지수(14:00)가 예정돼 있고, 독일은 휴장하며 미국·영국·프랑스·홍콩은 조기 폐장합니다. 미국 채권시장은 오후 2시 조기 마감하고 25일은 성탄절 휴장입니다."
+  "코스피는 5,246.43(+0.44%)로 2거래일 연속 올랐고, 코스닥은 737.23(-0.45%)로 3거래일 연속 내렸습니다. 코스피는 5,293.32(+1.34%)에 출발해 5,300선 턱밑까지 갔지만 외국인과 개인의 매도에 상승폭이 줄었습니다. 기관이 약 1조5,440억원을 순매수해 지수를 방어했고, 외국인은 전일 14거래일 만에 순매수로 돌아선 뒤 하루 만에 약 4,070억원 순매도로 돌아섰습니다(개인 약 1조1,820억원 순매도). 미중 무역휴전 6개월 연장과 반도체 반등에 삼성전자(+1.60%)가 올랐고, CES 2027을 앞두고 로봇 기대가 이어진 현대차는 +3.16% 올랐습니다. SK하이닉스는 +0.08%로 제자리였습니다. 코스닥은 기관이 약 507억원 순매도해 하락했습니다. 중국 상해종합은 3,583.72(+0.14%)로 상승했고, 홍콩은 성탄절 연휴로 오전장만 열렸습니다.",
+  "미국 증시는 성탄절 전 단축 거래(오후 1시 폐장)에서 상승했습니다. 다우 50,539.15(+0.86%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%)로 마감했고, 3대 지수 모두 2주 연속 주간 상승을 기록했습니다. 장 마감 직전 트럼프 대통령이 대중국 AI칩 수출통제법에 서명하겠다고 밝혔고(\"거부권은 쓰지 않겠다\"), 중국은 단호한 대응을 경고했습니다. 반도체주는 반등해 엔비디아가 4%대 올랐고 필라델피아반도체지수는 1%대 올랐습니다. 국채금리는 보합권, 국제유가는 하락했습니다.",
+  "원/달러는 연말 수출업체의 달러 매도와 위험선호 회복으로 3.5원 내린 1,335.4원에 주간 거래를 마쳤고, 25일 성탄절은 한국·미국 등이 휴장했습니다. [월요일] 오늘은 올해 증시 마지막 3거래일의 첫날로, 28일은 대주주 양도소득세 회피성 매도의 사실상 마지막 거래일입니다. 이어 29일 배당락, 30일 한국 11월 산업생산과 D램·낸드 계약가격, 31일(한국시간) 미 12월 FOMC 의사록과 중국 PMI가 예정돼 있습니다. 외국인 순매도 지속 여부와 트럼프 대통령의 수출통제법 서명 후 중국의 대응이 주요 변수입니다."
  ]
 }
