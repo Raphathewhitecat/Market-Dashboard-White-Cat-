@@ -1,147 +1,159 @@
 {
- "title": "2026.12.28 Daily 시황",
+ "title": "2026.12.29 Daily 시황",
  "news": {
   "kr": [
    {
-    "h": "[월요일] 코스피 5,139.09(-2.05%) 급락, 코스닥 737.70(+0.06%) 4거래일 만에 반등: 미국 대중 반도체 수출통제법 발효 우려와 개인 대규모 매도",
+    "h": "[화요일] 코스피 5,238.44(+1.93%)·코스닥 761.80(+3.27%) 동반 급반등: 대주주 양도세 회피 매도가 끝나고 개인 매수 전환, 배당락일에도 하루 만에 전일 낙폭(-2.05%) 대부분 회복",
     "l": [
      [
-      "비즈니스코리아",
-      "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789"
+      "PPSS",
+      "https://ppss.kr/news/articleView.html?idxno=329144"
      ],
      [
-      "위클리오늘",
-      "http://www.weeklytoday.com/news/articleView.html?idxno=807073"
-     ],
-     [
-      "아시아경제",
-      "https://view.asiae.co.kr/article/2026122815494349554"
-     ]
-    ]
-   },
-   {
-    "h": "[월요일] 대주주 양도세 회피 마지막 매도일, 개인 코스피 약 2조1,600억원 순매도(SK하이닉스 약 1조700억·삼성전자 약 7,060억 순매도), 기관 약 1조7,000억·외국인 약 5,500억원 순매수",
-    "l": [
-     [
-      "자본시장뉴스",
-      "https://www.jabon.co.kr/news/articleView.html?idxno=10651"
-     ],
-     [
-      "데일리비즈온",
-      "https://www.dailybizon.com/news/articleView.html?idxno=73141"
-     ],
-     [
-      "위클리오늘",
-      "http://www.weeklytoday.com/news/articleView.html?idxno=807073"
-     ]
-    ]
-   },
-   {
-    "h": "[월요일] SK하이닉스 3~4%대·삼성전자 2%대 하락, 두 종목 시가총액 하루 60조원 넘게 감소",
-    "l": [
-     [
-      "데일리비즈온",
-      "https://www.dailybizon.com/news/articleView.html?idxno=73141"
-     ],
-     [
-      "위클리오늘",
-      "http://www.weeklytoday.com/news/articleView.html?idxno=807073"
-     ]
-    ]
-   },
-   {
-    "h": "[월요일] 코스닥은 외국인 약 1,900억원·기관 약 1,770억원 순매수로 상승 전환했으나 장 막판 상승폭 대부분 반납, 개인 약 3,530억원 순매도",
-    "l": [
-     [
-      "자본시장뉴스",
-      "https://www.jabon.co.kr/news/articleView.html?idxno=10651"
+      "더리포트",
+      "https://www.thereport.co.kr/news/articleView.html?idxno=94818"
      ],
      [
       "비즈니스코리아",
-      "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789"
+      "https://www.businesskorea.co.kr/news/articleView.html?idxno=284896"
      ]
     ]
    },
    {
-    "h": "[월요일] 원/달러 1,335.8원 주간 마감(24일 종가 대비 +0.4원): 수출업체 달러 매도 vs 외국인 배당 역송금 경계, 마감 후 쿠바 공습 소식에 1,340원 돌파",
+    "h": "[화요일] 개인 코스피 약 5,250억원 순매수, 외국인 약 4,100억원대·기관 약 918억원 순매도(연기금은 약 2,460억원 순매수), 외국인은 코스피200 선물 약 7,500억원 순매수",
     "l": [
      [
-      "뉴스1(네이트)",
-      "https://m.news.nate.com/view/20261228n23911"
+      "뉴데일리",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
      ],
      [
-      "이투데이",
-      "https://www.etoday.co.kr/news/view/2666022"
+      "더리포트",
+      "https://www.thereport.co.kr/news/articleView.html?idxno=94818"
      ],
      [
-      "뉴시스(네이트)",
-      "https://news.nate.com/view/20261228n21038"
+      "미디어펜",
+      "https://www.mediapen.com/news/view/1147801"
+     ]
+    ]
+   },
+   {
+    "h": "[화요일] 삼성전자·SK하이닉스 강세, LG에너지솔루션 +3%대, 에너지·방산 급등: 쿠바 공습 여파와 중국 태양광·배터리 생산능력 조정 기대",
+    "l": [
+     [
+      "뉴데일리",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+     ],
+     [
+      "프리진경제",
+      "https://www.freezine.co.kr/news/articleView.html?idxno=19267"
+     ],
+     [
+      "비즈니스코리아",
+      "https://www.businesskorea.co.kr/news/articleView.html?idxno=284896"
+     ]
+    ]
+   },
+   {
+    "h": "[화요일] 코스닥은 외국인 약 1,750억원·기관 약 450억원 순매수로 3.27% 급등, 개인 약 1,920억원 순매도: 일반서비스(+5.6%)·제약(+5.2%)·금속(+4.9%) 강세",
+    "l": [
+     [
+      "더리포트",
+      "https://www.thereport.co.kr/news/articleView.html?idxno=94818"
+     ],
+     [
+      "뉴데일리",
+      "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+     ],
+     [
+      "JKN",
+      "https://news.jkn.co.kr/post/1207735"
+     ]
+    ]
+   },
+   {
+    "h": "[화요일] 원/달러 1,330.3원 주간 마감(-5.5원): 수출업체 달러 매도·외국인 달러선물 매도, 장중 1,328.7원으로 15일 이후 최저, 전일 쿠바 공습에 야간 1,342원까지 상승 후 하락",
+    "l": [
+     [
+      "뉴스1",
+      "https://www.news1.kr/finance/market-exr/6401929"
+     ],
+     [
+      "서울경제",
+      "https://m.sedaily.com/article/20132204"
+     ],
+     [
+      "베타뉴스",
+      "https://www.betanews.net/article/view/beta202612290154"
      ]
     ]
    }
   ],
   "gl": [
    {
-    "h": "[월요일] 뉴욕증시 하락 마감: 다우 50,481.92(-0.11%), S&P500 7,418.97(-0.16%), 나스닥 25,090.63(-0.38%), 쿠바 공습과 빅테크 약세",
+    "h": "[화요일] 뉴욕증시 이틀째 하락: 다우 50,455.94(-0.1%), S&P500 7,393.40(-0.3%), 나스닥 24,936.33(-0.6%), 이번 주 S&P500 -0.5%·나스닥 -1.0%",
     "l": [
      [
-      "AP(헤럴드리뷰)",
-      "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
+      "AP(더 텔레그래프)",
+      "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php"
      ],
      [
-      "CT Post(AP)",
-      "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
-     ]
-    ]
-   },
-   {
-    "h": "[월요일] 미국, 쿠바 드론·미사일 시설 정밀 공습: 트럼프 \"완전히 성공\", 쿠바 하바나 항 군사시설·조선소 파괴",
-    "l": [
-     [
-      "CNBC",
-      "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+      "AP(톨레도 블레이드)",
+      "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
      ],
      [
       "Yahoo Finance",
-      "https://finance.yahoo.com/markets/article/us-strikes-against-cuba-pushing-stocks-lower-at-market-open-143854144.html"
+      "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
      ]
     ]
    },
    {
-    "h": "[일요일] 트럼프 \"AI칩 수출통제법 서명 안 하지만 거부권도 안 쓴다\" 입장 번복: 법은 1월 1일 발효, 중국은 보복 조치 재경고",
+    "h": "[화요일] 올해 마지막 미 7년물 국채 입찰 부진: 응찰률 2.30배로 2021년 12월 이후 최저, 10년물 금리 5.06%대(5% 상회) 유지",
     "l": [
      [
-      "CNBC",
-      "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      "스톡타이탄(CNBC 인용)",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
      ],
      [
-      "CNN",
-      "https://edition.cnn.com/2026/12/27/politics/trump-ai-chip-bill"
-     ],
-     [
-      "ABC뉴스",
-      "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+      "TheStreet",
+      "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777"
      ]
     ]
    },
    {
-    "h": "[월요일] 오픈AI 4분기 매출 내부 목표 미달 보도(FT)에 AI 인프라주 약세: 코어위브 5%가량 하락",
+    "h": "[화요일] 반도체주 약세: 마이크론 -4.54%, 알파벳도 하락해 나스닥 부진 주도",
     "l": [
      [
-      "FinanceFeeds",
-      "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
+      "스톡타이탄",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
      ],
      [
-      "KuCoin",
-      "https://www.kucoin.com/news/flash/u-s-stock-futures-drop-amid-military-strike-on-cuba-and-openai-revenue-slowdown"
+      "Yahoo Finance",
+      "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     ],
+     [
+      "TheStreet",
+      "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777"
+     ]
+    ]
+   },
+   {
+    "h": "[화요일] 쿠바 공습 여진·달러 강세: 달러인덱스 0.3% 오른 106.7대, 항공·크루즈주 약세 이어져",
+    "l": [
+     [
+      "AP(WPRI)",
+      "https://www.wpri.com/news/us-and-world/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/"
+     ],
+     [
+      "TheStreet",
+      "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777"
      ]
     ]
    }
   ]
  },
  "summary": [
-  "코스피는 5,139.09(-2.05%)로 급락했고, 코스닥은 737.70(+0.06%)으로 4거래일 만에 올랐습니다. 대주주 양도소득세 회피 마지막 매도일에 개인이 코스피에서 약 2조1,600억원을 순매도했고, 이 가운데 SK하이닉스(약 1조700억원)와 삼성전자(약 7,060억원)가 80% 이상을 차지했습니다. 기관 약 1조7,000억원, 외국인 약 5,500억원이 순매수했지만 SK하이닉스(3~4%대)와 삼성전자(2%대) 하락을 막지 못했습니다. 미국의 대중 반도체 수출통제법 발효 우려로 반도체가 약했고, 셀트리온 등 헬스케어는 올랐습니다. 코스닥은 외국인·기관 매수로 한때 745.32까지 올랐다가 대부분 반납했습니다. 원/달러는 24일 종가보다 0.4원 오른 1,335.8원에 마감했고, 장 마감 후 쿠바 공습 소식에 1,340원대로 올랐습니다.",
-  "미국 증시는 소폭 하락했습니다. 다우 50,481.92(-0.11%), S&P500 7,418.97(-0.16%), 나스닥 25,090.63(-0.38%)로 마감했습니다. 미국이 쿠바의 드론·미사일 시설을 공습했다는 소식에 여행·크루즈주가 내렸고 빅테크가 약세였습니다. 트럼프 대통령은 27일 AI칩 수출통제법에 서명하지 않지만 거부권도 쓰지 않겠다고 밝혀 법은 1월 1일 발효될 전망이며, 중국은 보복 조치를 다시 경고했습니다. FT는 오픈AI의 4분기 매출이 내부 목표에 못 미친 것으로 보도했고, AI 인프라주가 약세였습니다. 미 국채 2·5년물 입찰은 수요가 부진했습니다.",
-  "[화요일] 오늘은 12월 결산법인 배당락일이고 한국은행 금통위 의사록(16:00)과 기업경기조사(06:00)가 나옵니다. 30일에는 한국 11월 산업생산과 D램·낸드 계약가격, 31일(한국시간)에는 미 12월 FOMC 의사록과 한국 12월 소비자물가, 중국 PMI가 예정돼 있습니다. 외국인 배당금 약 53억달러의 환전 수요와 수출통제법 발효 이후 중국의 대응이 주요 변수입니다."
+  "코스피는 5,238.44(+1.93%), 코스닥은 761.80(+3.27%)로 마감했습니다. 전날 대주주 양도소득세 회피성 매도(개인 약 2조원 순매도)가 끝나면서 개인이 코스피에서 약 5,250억원을 순매수로 돌아섰고, 배당락일에도 전일 낙폭(-2.05%)을 하루 만에 대부분 회복했습니다. 외국인은 현물에서 약 4,100억원대, 기관은 약 918억원을 순매도했지만 연기금이 약 2,460억원을 순매수했고, 외국인은 코스피200 선물을 약 7,500억원 순매수했습니다. 삼성전자·SK하이닉스가 강세였고 LG에너지솔루션(+3%대), 에너지·방산 업종이 올랐습니다. 코스닥은 외국인(약 1,750억원)과 기관(약 450억원)의 동반 순매수로 3% 넘게 올랐습니다. 원/달러는 수출업체 달러 매도에 5.5원 내린 1,330.3원에 마감했습니다.",
+  "미국 증시는 이틀째 하락했습니다. 다우 50,455.94(-0.1%), S&P500 7,393.40(-0.3%), 나스닥 24,936.33(-0.6%)로 마감했고, 이번 주 S&P500은 0.5%, 나스닥은 1.0% 내렸습니다. 반도체주가 약해 마이크론이 4.54% 내렸고 알파벳도 하락했으며, 항공·크루즈주는 쿠바 공습 여진에 약세를 이어갔습니다. 올해 마지막 7년물 국채 입찰은 응찰률이 2.30배로 2021년 12월 이후 최저를 기록해 10년물 금리가 5.06%대를 유지했고, 달러인덱스는 0.3% 올라 106.7대였습니다.",
+  "[수요일] 오늘은 올해 국내 증시 마지막 거래일(폐장일)이고, 31일과 1월 1일은 휴장입니다. 08:00 한국 11월 산업활동동향이 나오고, 31일(한국시간) 새벽에는 미 12월 FOMC 의사록이 공개됩니다. 1월 1일에는 미국 대중 반도체 수출통제법이 발효될 예정이어서 중국의 대응이 반도체주의 주요 변수입니다."
  ]
 }
